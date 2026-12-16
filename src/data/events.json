@@ -347,7 +347,6 @@
     "endTime": "17:00",
     "url": "https://melrosepubliclibrary.assabetinteractive.com/calendar/teen-volunteer-session-grades-6th-12th-4/",
     "audience": "Teens",
-    "registrationRequired": true,
     "id": "melrose-public-library-31",
     "library": "Melrose Public Library"
   },
@@ -359,7 +358,6 @@
     "endTime": "20:30",
     "url": "https://melrosepubliclibrary.assabetinteractive.com/calendar/the-authors-corner-with-hank-phillippi-ryan-in-conversation-with-jane-healey/",
     "audience": "Adults",
-    "registrationRequired": true,
     "id": "melrose-public-library-32",
     "library": "Melrose Public Library"
   },
@@ -584,52 +582,6 @@
     "library": "Melrose Public Library"
   },
   {
-    "title": "Booked & Babbling",
-    "description": "Songs, stories, and social time for babies! We'll read a board book together and sing some songs. For kiddos 0-11 months and their caregivers!",
-    "date": "2026-12-15",
-    "startTime": "09:30",
-    "endTime": "10:00",
-    "url": "https://events.getlocalhop.com/booked-and-babbling/event/m6mzBStIyh/",
-    "audience": "Children",
-    "registrationRequired": true,
-    "id": "stoneham-public-library-0",
-    "library": "Stoneham Public Library"
-  },
-  {
-    "title": "Matthew Shindell Author Talk",
-    "description": "The Moon captivates our collective imagination, serving as a calendar, a mythic deity, an artistic muse, and a scientific frontier. Join us for a fascinating virtual conversation with Smithsonian National Air and Space Museum curator Matthew Shindell as we delve into his book, Lunar: A History of the Moon in Myths, Maps, and Matter. President John F. Kennedy&rsquo;s rousing &ldquo;We will go to the Moon&rdquo; speech in 1961 before the US Congress catalyzed the celebrated Apollo program, spurring the US Geological Survey&rsquo;s scientists to map the Moon. Over the next eleven years a team of twenty-two, including a dozen illustrator-cartographers, created forty-four charts that helped set the course of space exploration. For the first time, each of those beautifully hand-drawn, colorful charts is presented together in one stunning book. In Lunar, National Air and Space Museum curator Matthew Shindell&rsquo;s expert commentary accompanies each chart, along with the key geological characteristics and interpretations that were set out in the original Geologic Atlas of the Moon. Interwoven throughout the book are contributions from scholars devoted to studying the multifaceted significance of the Moon to humankind around the world. Traveling from the Stone Age to the present day, they explore a wide range of topics: the prehistoric lunar calendar; the role of the Moon in creation myths of Ancient Egypt, Greece, and Rome; the role of the Moon in astrology; the importance of the Moon in establishing an Earth-centered solar system; the association of the Moon with madness and the menstrual cycle; how the Moon governs the tides; and the use of the Moon in surrealist art. Register today for a thorough exploration of the Moon&rsquo;s role in popular culture, science, and myth! All SPL Virtual Talks are brought to you by the Friends of the Stoneham Library! See upcoming events here. See past event recordings here. Sign up for our Stoneham Public Library newsletter, Illuminated Stacks.",
-    "date": "2026-12-15",
-    "startTime": "14:00",
-    "endTime": "15:00",
-    "url": "https://events.getlocalhop.com/matthew-shindell-author-talk/event/tgPyvkMzmC/",
-    "audience": "Adults",
-    "id": "stoneham-public-library-1",
-    "library": "Stoneham Public Library"
-  },
-  {
-    "title": "Gaming Night",
-    "description": "Join Kevin for Gaming Night! Hang out, relax, game, and meet new people! Available consoles will be XBOX and Nintendo Switch.",
-    "date": "2026-12-15",
-    "startTime": "18:00",
-    "endTime": "20:00",
-    "url": "https://events.getlocalhop.com/gaming-night/event/1FR247hqXG/",
-    "audience": "Teens",
-    "id": "stoneham-public-library-2",
-    "library": "Stoneham Public Library"
-  },
-  {
-    "title": "Twilight Tales",
-    "description": "Venture to the library for a story time before bed! Feel free to wear your jams and bring a stuffie along~ Sign up is requested so we know how many people to expect!",
-    "date": "2026-12-15",
-    "startTime": "18:00",
-    "endTime": "18:30",
-    "url": "https://events.getlocalhop.com/twilight-tales/event/ZkkHlwmegp/",
-    "audience": "Children",
-    "registrationRequired": true,
-    "id": "stoneham-public-library-3",
-    "library": "Stoneham Public Library"
-  },
-  {
     "title": "Drop-in Tech Support",
     "description": "This drop-in program is open to anyone looking for help with technology. Designed as a judgment-free space, library staff are here to assist with any questions you may have about your devices&mdash;laptops, tablets, smartphones, and more. We&rsquo;re also happy to help with general tech topics like email, filling out online forms or applications, and anything else you might be curious about. If you have questions about a specific device, please bring it with you if you&rsquo;re able. Questions? Reach out to Anna Powers | apowers@noblenet.org Sign up for our Stoneham Public Library newsletter, Illuminated Stacks, to stay up to date with programs and services.",
     "date": "2026-12-16",
@@ -637,7 +589,7 @@
     "endTime": "12:00",
     "url": "https://events.getlocalhop.com/dropin-tech-support/event/LF2Nb9cDns/",
     "audience": "Adults",
-    "id": "stoneham-public-library-4",
+    "id": "stoneham-public-library-0",
     "library": "Stoneham Public Library"
   },
   {
@@ -649,7 +601,7 @@
     "url": "https://events.getlocalhop.com/toddler-tales/event/3hQepEGDvh/",
     "audience": "Children",
     "registrationRequired": true,
-    "id": "stoneham-public-library-5",
+    "id": "stoneham-public-library-1",
     "library": "Stoneham Public Library"
   },
   {
@@ -661,7 +613,7 @@
     "url": "https://events.getlocalhop.com/alphabet-soup/event/RayoN6Tqqg/",
     "audience": "Children",
     "registrationRequired": true,
-    "id": "stoneham-public-library-6",
+    "id": "stoneham-public-library-2",
     "library": "Stoneham Public Library"
   },
   {
@@ -672,7 +624,7 @@
     "endTime": "16:30",
     "url": "https://events.getlocalhop.com/quick-stitch/event/jGRB5iXZn3/",
     "audience": "Teens",
-    "id": "stoneham-public-library-7",
+    "id": "stoneham-public-library-3",
     "library": "Stoneham Public Library"
   },
   {
@@ -683,7 +635,7 @@
     "endTime": "20:00",
     "url": "https://events.getlocalhop.com/chess-club/event/J1OfWjDfZW/",
     "audience": "Adults",
-    "id": "stoneham-public-library-8",
+    "id": "stoneham-public-library-4",
     "library": "Stoneham Public Library"
   },
   {
@@ -695,7 +647,7 @@
     "url": "https://events.getlocalhop.com/embroidery-with-yuchin/event/HTA5TORkbD/",
     "audience": "Teens",
     "registrationRequired": true,
-    "id": "stoneham-public-library-9",
+    "id": "stoneham-public-library-5",
     "library": "Stoneham Public Library"
   },
   {
@@ -704,7 +656,7 @@
     "date": "2026-12-18",
     "url": "https://events.getlocalhop.com/casual-coloring-a-dropin-program/event/t4WeXyNbfp/",
     "audience": "Adults",
-    "id": "stoneham-public-library-10",
+    "id": "stoneham-public-library-6",
     "library": "Stoneham Public Library"
   },
   {
@@ -715,7 +667,7 @@
     "endTime": "12:00",
     "url": "https://events.getlocalhop.com/dropin-tech-support/event/LF2Nb9cDns/",
     "audience": "Adults",
-    "id": "stoneham-public-library-11",
+    "id": "stoneham-public-library-7",
     "library": "Stoneham Public Library"
   },
   {
@@ -727,7 +679,7 @@
     "url": "https://events.getlocalhop.com/frozen-friday/event/5EvowlzL8i/",
     "audience": "Children",
     "registrationRequired": true,
-    "id": "stoneham-public-library-12",
+    "id": "stoneham-public-library-8",
     "library": "Stoneham Public Library"
   },
   {
@@ -738,7 +690,7 @@
     "endTime": "16:30",
     "url": "https://events.getlocalhop.com/cozy-coloring/event/wFggk2TIHh/",
     "audience": "Teens",
-    "id": "stoneham-public-library-13",
+    "id": "stoneham-public-library-9",
     "library": "Stoneham Public Library"
   },
   {
@@ -749,7 +701,7 @@
     "endTime": "11:00",
     "url": "https://events.getlocalhop.com/slow-flow-yoga/event/gAHjTcJOIC/",
     "audience": "Teens",
-    "id": "stoneham-public-library-14",
+    "id": "stoneham-public-library-10",
     "library": "Stoneham Public Library"
   },
   {
@@ -760,7 +712,7 @@
     "endTime": "13:00",
     "url": "https://events.getlocalhop.com/lego-builders/event/OBTLALEwlj/",
     "audience": "Children",
-    "id": "stoneham-public-library-15",
+    "id": "stoneham-public-library-11",
     "library": "Stoneham Public Library"
   },
   {
@@ -771,7 +723,7 @@
     "endTime": "12:00",
     "url": "https://events.getlocalhop.com/dropin-tech-support/event/LF2Nb9cDns/",
     "audience": "Adults",
-    "id": "stoneham-public-library-16",
+    "id": "stoneham-public-library-12",
     "library": "Stoneham Public Library"
   },
   {
@@ -782,7 +734,7 @@
     "endTime": "20:00",
     "url": "https://events.getlocalhop.com/its-a-wrap-diy-gift-wrapping/event/DVGAWlCA2l/",
     "audience": "Adults",
-    "id": "stoneham-public-library-17",
+    "id": "stoneham-public-library-13",
     "library": "Stoneham Public Library"
   },
   {
@@ -794,7 +746,7 @@
     "url": "https://events.getlocalhop.com/booked-and-babbling/event/z4HMqfQxaG/",
     "audience": "Children",
     "registrationRequired": true,
-    "id": "stoneham-public-library-18",
+    "id": "stoneham-public-library-14",
     "library": "Stoneham Public Library"
   },
   {
@@ -805,7 +757,7 @@
     "endTime": "16:30",
     "url": "https://events.getlocalhop.com/teen-craft-collective/event/uF83xBr1G0/",
     "audience": "Teens",
-    "id": "stoneham-public-library-19",
+    "id": "stoneham-public-library-15",
     "library": "Stoneham Public Library"
   },
   {
@@ -816,7 +768,7 @@
     "endTime": "12:00",
     "url": "https://events.getlocalhop.com/dropin-tech-support/event/LF2Nb9cDns/",
     "audience": "Adults",
-    "id": "stoneham-public-library-20",
+    "id": "stoneham-public-library-16",
     "library": "Stoneham Public Library"
   },
   {
@@ -827,7 +779,7 @@
     "endTime": "20:00",
     "url": "https://events.getlocalhop.com/film-club/event/OboPccVAq8/",
     "audience": "Adults",
-    "id": "stoneham-public-library-21",
+    "id": "stoneham-public-library-17",
     "library": "Stoneham Public Library"
   },
   {
@@ -838,7 +790,7 @@
     "endTime": "21:00",
     "url": "https://events.getlocalhop.com/library-closed-at-1-pm/event/G0z3nA2yc7/",
     "audience": "Children",
-    "id": "stoneham-public-library-22",
+    "id": "stoneham-public-library-18",
     "library": "Stoneham Public Library"
   },
   {
@@ -849,7 +801,7 @@
     "endTime": "17:00",
     "url": "https://events.getlocalhop.com/library-closed/event/HmOwNLQrIA/",
     "audience": "Children",
-    "id": "stoneham-public-library-23",
+    "id": "stoneham-public-library-19",
     "library": "Stoneham Public Library"
   },
   {
@@ -860,7 +812,7 @@
     "endTime": "12:00",
     "url": "https://events.getlocalhop.com/dropin-tech-support/event/LF2Nb9cDns/",
     "audience": "Adults",
-    "id": "stoneham-public-library-24",
+    "id": "stoneham-public-library-20",
     "library": "Stoneham Public Library"
   },
   {
@@ -871,7 +823,7 @@
     "endTime": "19:30",
     "url": "https://events.getlocalhop.com/yoga-flow-with-sheila-kelley/event/vAqRfxAZeB/",
     "audience": "Adults",
-    "id": "stoneham-public-library-25",
+    "id": "stoneham-public-library-21",
     "library": "Stoneham Public Library"
   },
   {
@@ -882,7 +834,7 @@
     "endTime": "20:30",
     "url": "https://events.getlocalhop.com/monday-night-book-group/event/CnEqmdQJWk/",
     "audience": "Adults",
-    "id": "stoneham-public-library-26",
+    "id": "stoneham-public-library-22",
     "library": "Stoneham Public Library"
   },
   {
@@ -894,7 +846,7 @@
     "url": "https://events.getlocalhop.com/booked-and-babbling/event/rIo7rlIFxN/",
     "audience": "Children",
     "registrationRequired": true,
-    "id": "stoneham-public-library-27",
+    "id": "stoneham-public-library-23",
     "library": "Stoneham Public Library"
   },
   {
@@ -906,7 +858,7 @@
     "url": "https://events.getlocalhop.com/twilight-tales/event/4PV202QM6n/",
     "audience": "Children",
     "registrationRequired": true,
-    "id": "stoneham-public-library-28",
+    "id": "stoneham-public-library-24",
     "library": "Stoneham Public Library"
   },
   {
@@ -918,7 +870,7 @@
     "url": "https://events.getlocalhop.com/hooked-on-crafting/event/Rzmyf4QUjC/",
     "audience": "Adults",
     "registrationRequired": true,
-    "id": "stoneham-public-library-29",
+    "id": "stoneham-public-library-25",
     "library": "Stoneham Public Library"
   },
   {
@@ -929,7 +881,7 @@
     "endTime": "20:00",
     "url": "https://events.getlocalhop.com/enchanted-pages-society/event/X1xld7XFyJ/",
     "audience": "Adults",
-    "id": "stoneham-public-library-30",
+    "id": "stoneham-public-library-26",
     "library": "Stoneham Public Library"
   },
   {
@@ -940,7 +892,7 @@
     "endTime": "12:00",
     "url": "https://events.getlocalhop.com/dropin-tech-support/event/LF2Nb9cDns/",
     "audience": "Adults",
-    "id": "stoneham-public-library-31",
+    "id": "stoneham-public-library-27",
     "library": "Stoneham Public Library"
   },
   {
@@ -952,7 +904,7 @@
     "url": "https://events.getlocalhop.com/toddler-tales/event/YE92SYRa1X/",
     "audience": "Children",
     "registrationRequired": true,
-    "id": "stoneham-public-library-32",
+    "id": "stoneham-public-library-28",
     "library": "Stoneham Public Library"
   },
   {
@@ -964,7 +916,7 @@
     "url": "https://events.getlocalhop.com/noon-year-party/event/3fpGnJhMp4/",
     "audience": "Children",
     "registrationRequired": true,
-    "id": "stoneham-public-library-33",
+    "id": "stoneham-public-library-29",
     "library": "Stoneham Public Library"
   },
   {
@@ -975,7 +927,7 @@
     "endTime": "21:00",
     "url": "https://events.getlocalhop.com/library-closed-at-5-pm/event/h9tlZ94TGv/",
     "audience": "Children",
-    "id": "stoneham-public-library-34",
+    "id": "stoneham-public-library-30",
     "library": "Stoneham Public Library"
   },
   {
@@ -984,7 +936,7 @@
     "date": "2027-01-01",
     "url": "https://events.getlocalhop.com/library-closed/event/QXis2G6z5h/",
     "audience": "Children",
-    "id": "stoneham-public-library-35",
+    "id": "stoneham-public-library-31",
     "library": "Stoneham Public Library"
   },
   {
@@ -995,7 +947,7 @@
     "endTime": "12:00",
     "url": "https://events.getlocalhop.com/dropin-tech-support/event/LF2Nb9cDns/",
     "audience": "Adults",
-    "id": "stoneham-public-library-36",
+    "id": "stoneham-public-library-32",
     "library": "Stoneham Public Library"
   },
   {
@@ -1007,7 +959,7 @@
     "url": "https://events.getlocalhop.com/art-with-erica/event/juCNeFDMxC/",
     "audience": "Adults",
     "registrationRequired": true,
-    "id": "stoneham-public-library-37",
+    "id": "stoneham-public-library-33",
     "library": "Stoneham Public Library"
   },
   {
@@ -1018,7 +970,7 @@
     "endTime": "19:30",
     "url": "https://events.getlocalhop.com/gentle-yoga/event/cz3AEicTdP/",
     "audience": "Adults",
-    "id": "stoneham-public-library-38",
+    "id": "stoneham-public-library-34",
     "library": "Stoneham Public Library"
   },
   {
@@ -1029,7 +981,7 @@
     "endTime": "12:00",
     "url": "https://events.getlocalhop.com/dropin-tech-support/event/LF2Nb9cDns/",
     "audience": "Adults",
-    "id": "stoneham-public-library-39",
+    "id": "stoneham-public-library-35",
     "library": "Stoneham Public Library"
   },
   {
@@ -1040,7 +992,7 @@
     "endTime": "17:00",
     "url": "https://events.getlocalhop.com/jeff-kinney-author-talk/event/IfswdhTYzX/",
     "audience": "Children",
-    "id": "stoneham-public-library-40",
+    "id": "stoneham-public-library-36",
     "library": "Stoneham Public Library"
   },
   {
@@ -1051,7 +1003,7 @@
     "endTime": "20:30",
     "url": "https://events.getlocalhop.com/mysteries-around-the-world-book-group/event/IlqPwUAUFW/",
     "audience": "Adults",
-    "id": "stoneham-public-library-41",
+    "id": "stoneham-public-library-37",
     "library": "Stoneham Public Library"
   },
   {
@@ -1062,7 +1014,7 @@
     "endTime": "20:00",
     "url": "https://events.getlocalhop.com/chess-club/event/J1OfWjDfZW/",
     "audience": "Adults",
-    "id": "stoneham-public-library-42",
+    "id": "stoneham-public-library-38",
     "library": "Stoneham Public Library"
   },
   {
@@ -1071,7 +1023,7 @@
     "date": "2027-01-08",
     "url": "https://events.getlocalhop.com/casual-coloring-a-dropin-program/event/t4WeXyNbfp/",
     "audience": "Adults",
-    "id": "stoneham-public-library-43",
+    "id": "stoneham-public-library-39",
     "library": "Stoneham Public Library"
   },
   {
@@ -1082,7 +1034,7 @@
     "endTime": "12:00",
     "url": "https://events.getlocalhop.com/dropin-tech-support/event/LF2Nb9cDns/",
     "audience": "Adults",
-    "id": "stoneham-public-library-44",
+    "id": "stoneham-public-library-40",
     "library": "Stoneham Public Library"
   },
   {
@@ -1094,7 +1046,7 @@
     "url": "https://events.getlocalhop.com/community-reiki-clinic/event/7A0qo4vCEo/",
     "audience": "Adults",
     "registrationRequired": true,
-    "id": "stoneham-public-library-45",
+    "id": "stoneham-public-library-41",
     "library": "Stoneham Public Library"
   },
   {
@@ -1105,7 +1057,7 @@
     "endTime": "14:45",
     "url": "https://events.getlocalhop.com/documentary-wow/event/PJ6R2oPKDn/",
     "audience": "Adults",
-    "id": "stoneham-public-library-46",
+    "id": "stoneham-public-library-42",
     "library": "Stoneham Public Library"
   },
   {
@@ -1116,7 +1068,7 @@
     "endTime": "12:00",
     "url": "https://events.getlocalhop.com/dropin-tech-support/event/LF2Nb9cDns/",
     "audience": "Adults",
-    "id": "stoneham-public-library-47",
+    "id": "stoneham-public-library-43",
     "library": "Stoneham Public Library"
   },
   {
@@ -1128,7 +1080,7 @@
     "url": "https://events.getlocalhop.com/mahjong-club/event/pj2vsOilF6/",
     "audience": "Adults",
     "registrationRequired": true,
-    "id": "stoneham-public-library-48",
+    "id": "stoneham-public-library-44",
     "library": "Stoneham Public Library"
   },
   {
@@ -1139,7 +1091,7 @@
     "endTime": "12:00",
     "url": "https://events.getlocalhop.com/dropin-tech-support/event/LF2Nb9cDns/",
     "audience": "Adults",
-    "id": "stoneham-public-library-49",
+    "id": "stoneham-public-library-45",
     "library": "Stoneham Public Library"
   },
   {
@@ -1150,7 +1102,38 @@
     "endTime": "20:00",
     "url": "https://events.getlocalhop.com/documentary-wow-discussion/event/lxdYaaeXfv/",
     "audience": "Adults",
-    "id": "stoneham-public-library-50",
+    "id": "stoneham-public-library-46",
+    "library": "Stoneham Public Library"
+  },
+  {
+    "title": "Chess Club",
+    "description": "Are you interested in learning how to play chess? Looking for something new and fun to do? Do you like to play chess, but don&rsquo;t have anyone to play chess with? Chess players of all kinds -- beginners and experts, casual and serious -- are welcome to attend the Stoneham Public Library&rsquo;s Chess Club! Meetings will take place every Thursday at 7pm. While some chess boards will be provided, players are also encouraged to bring their own boards. Questions? Contact Matthew Sowyrda: msowyrda@noblenet.org | 781-438-1324 Sign up for our Stoneham Public Library newsletter, Illuminated Stacks, to stay up to date on programs and services.",
+    "date": "2027-01-14",
+    "startTime": "19:00",
+    "endTime": "20:00",
+    "url": "https://events.getlocalhop.com/chess-club/event/J1OfWjDfZW/",
+    "audience": "Adults",
+    "id": "stoneham-public-library-47",
+    "library": "Stoneham Public Library"
+  },
+  {
+    "title": "Caro Claire Burke AuthorTalk",
+    "description": "Join us for a provocative and darkly humorous online conversation with author Caro Claire Burke as we dive into the debut book everyone&rsquo;s been buzzing about&ndash;Yesteryear, a GMA Book Club Pick and one of New York Times Best Books of the Year. Natalie lives a traditional lifestyle. Her charming farmhouse is rustic, her husband a handsome cowboy, her six children each more delightful than the last. So what if there are nannies and producers behind the scenes, her kitchen hiding industrial-grade fridges and ovens, her husband the heir to a political dynasty? What Natalie&rsquo;s followers&mdash;all 8 million of them&mdash;don&rsquo;t know won&rsquo;t hurt them. And The Angry Women? The privileged, Ivy League, coastal elite haters who call her an antifeminist iconoclast? They&rsquo;re sick with jealousy. Because Natalie isn&rsquo;t simply living the good life, she&rsquo;s living the ideal&mdash;and just so happens to be building an empire from it. Until one morning she wakes up in a life that isn&rsquo;t hers. Her home, her husband, her children&mdash;they&rsquo;re all familiar, but something&rsquo;s off. Her kitchen is warmed by a sputtering fire rather than electricity, her children are dirty and strange, and her soft-handed husband is suddenly a competent farmer. Just yesterday Natalie was curating photos of homemade jam for her Instagram, and now she&rsquo;s expected to haul firewood and handwash clothes until her fingers bleed. Has she become the unwitting star of a ruthless reality show? Could it really be time travel? Is she being tested by God? By Satan? When Natalie suffers a brutal injury in the woods, she realizes two things: This is not her beautiful life, and she must escape by any means possible.A gripping, electrifying novel that is as funny as it is frightening, Yesteryear is a gimlet-eyed look at tradition, fame, faith, and the grand performance of womanhood. Register now for the chance to participate! All SPL Virtual Talks are brought to you by the Friends of the Stoneham Library! See upcoming events here. See past event recordings here. Sign up for our Stoneham Public Library newsletter, Illuminated Stacks.",
+    "date": "2027-01-14",
+    "startTime": "19:00",
+    "endTime": "20:00",
+    "url": "https://events.getlocalhop.com/caro-claire-burke-authortalk/event/gAdL7uXovB/",
+    "audience": "Adults",
+    "id": "stoneham-public-library-48",
+    "library": "Stoneham Public Library"
+  },
+  {
+    "title": "Casual Coloring: A drop-in program",
+    "description": "Need to relieve stress and anxiety? Maybe you want to develop your creative side! Drop by the Stoneham Room for this artful drop-in program. We provide supplies, as well as staff-designed coloring pages, bookmarks, and supplies. Think of it as a quiet, stress-free, judgement-free space where you can relax, unwind, and forget about the worries and cares of modern life. If you&rsquo;re an artist who has a project in progress, bring it in and work on it here! While it&rsquo;s geared primarily towards adults, parents are welcome to bring their kids.",
+    "date": "2027-01-15",
+    "url": "https://events.getlocalhop.com/casual-coloring-a-dropin-program/event/t4WeXyNbfp/",
+    "audience": "Adults",
+    "id": "stoneham-public-library-49",
     "library": "Stoneham Public Library"
   },
   {
@@ -1176,17 +1159,6 @@
     "library": "Lucius Beebe Memorial Library (Wakefield)"
   },
   {
-    "title": "Teen Advisory Group",
-    "description": "For grades 7-12. Do you love the library? Do you want to create displays? Have you ever wanted to help with programs? Or tell the world your best book recommendations? Are you a teenager? Yeah? Then Teen Advisory Group is for you!Teen Advisory Group meets once a month with Teen Librarian Annie to actively work on projects and programs happening at the library.…<a href=\"https://wakefieldlibrary.assabetinteractive.com/calendar/teen-advisory-group-4/\" data-slug=\"teen-advisory-group-4\" class=\"event-description-excerpt-more\">Learn More</a>",
-    "date": "2026-12-01",
-    "startTime": "18:00",
-    "endTime": "19:00",
-    "url": "https://wakefieldlibrary.assabetinteractive.com/calendar/teen-advisory-group-4/",
-    "audience": "Teens",
-    "id": "lucius-beebe-memorial-library-(wakefield)-2",
-    "library": "Lucius Beebe Memorial Library (Wakefield)"
-  },
-  {
     "title": "Sustainable Gift Giving Event ",
     "description": "Sustainable GiftsWe all want to make them, help the planet, and give our friends and family something they might actually want or use for the holidays! Join us for our sustainable gift idea event where we will have a number of options for gift ideas, as well as a station to share your own.…<a href=\"https://wakefieldlibrary.assabetinteractive.com/calendar/sustainable-gift-giving-event/\" data-slug=\"sustainable-gift-giving-event\" class=\"event-description-excerpt-more\">Learn More</a>",
     "date": "2026-12-01",
@@ -1194,6 +1166,17 @@
     "endTime": "20:30",
     "url": "https://wakefieldlibrary.assabetinteractive.com/calendar/sustainable-gift-giving-event/",
     "audience": "Adults",
+    "id": "lucius-beebe-memorial-library-(wakefield)-2",
+    "library": "Lucius Beebe Memorial Library (Wakefield)"
+  },
+  {
+    "title": "Teen Advisory Group",
+    "description": "For grades 7-12. Do you love the library? Do you want to create displays? Have you ever wanted to help with programs? Or tell the world your best book recommendations? Are you a teenager? Yeah? Then Teen Advisory Group is for you!Teen Advisory Group meets once a month with Teen Librarian Annie to actively work on projects and programs happening at the library.…<a href=\"https://wakefieldlibrary.assabetinteractive.com/calendar/teen-advisory-group-4/\" data-slug=\"teen-advisory-group-4\" class=\"event-description-excerpt-more\">Learn More</a>",
+    "date": "2026-12-01",
+    "startTime": "18:00",
+    "endTime": "19:00",
+    "url": "https://wakefieldlibrary.assabetinteractive.com/calendar/teen-advisory-group-4/",
+    "audience": "Teens",
     "id": "lucius-beebe-memorial-library-(wakefield)-3",
     "library": "Lucius Beebe Memorial Library (Wakefield)"
   },
@@ -1597,7 +1580,6 @@
     "endTime": "10:00",
     "url": "https://wakefieldlibrary.assabetinteractive.com/calendar/1-and-2-year-old-story-time-347/",
     "audience": "Children",
-    "registrationRequired": true,
     "id": "lucius-beebe-memorial-library-(wakefield)-40",
     "library": "Lucius Beebe Memorial Library (Wakefield)"
   },
@@ -1609,7 +1591,6 @@
     "endTime": "11:15",
     "url": "https://wakefieldlibrary.assabetinteractive.com/calendar/1-and-2-year-old-story-time-353/",
     "audience": "Children",
-    "registrationRequired": true,
     "id": "lucius-beebe-memorial-library-(wakefield)-41",
     "library": "Lucius Beebe Memorial Library (Wakefield)"
   },
@@ -1632,7 +1613,6 @@
     "endTime": "16:30",
     "url": "https://wakefieldlibrary.assabetinteractive.com/calendar/kids-sewing-club-10/",
     "audience": "Children",
-    "registrationRequired": true,
     "id": "lucius-beebe-memorial-library-(wakefield)-43",
     "library": "Lucius Beebe Memorial Library (Wakefield)"
   },
@@ -1644,7 +1624,6 @@
     "endTime": "20:30",
     "url": "https://wakefieldlibrary.assabetinteractive.com/calendar/music-bingo-4/",
     "audience": "Adults",
-    "registrationRequired": true,
     "id": "lucius-beebe-memorial-library-(wakefield)-44",
     "library": "Lucius Beebe Memorial Library (Wakefield)"
   },
@@ -1809,6 +1788,26 @@
     "url": "https://wakefieldlibrary.assabetinteractive.com/calendar/drop-in-tech-help-482/",
     "audience": "Adults",
     "id": "lucius-beebe-memorial-library-(wakefield)-59",
+    "library": "Lucius Beebe Memorial Library (Wakefield)"
+  },
+  {
+    "title": "Library Closes at 1:00pm",
+    "description": "The library will close at 1 pm on 12/24 and be closed on 12/25, 12/26 and 12/27. We will reopen on Monday, 12/28, for normal hours.",
+    "date": "2026-12-24",
+    "startTime": "13:00",
+    "endTime": "21:00",
+    "url": "https://wakefieldlibrary.assabetinteractive.com/calendar/library-closes-at-1-00pm-4/",
+    "id": "lucius-beebe-memorial-library-(wakefield)-60",
+    "library": "Lucius Beebe Memorial Library (Wakefield)"
+  },
+  {
+    "title": "Library Closes at 1:00pm",
+    "description": "The library will close at 1 pm on 12/31 and be closed on 1/1. We will reopen on Saturday, 1/2, for normal hours.",
+    "date": "2026-12-31",
+    "startTime": "13:00",
+    "endTime": "21:00",
+    "url": "https://wakefieldlibrary.assabetinteractive.com/calendar/library-closes-at-1-00pm-5/",
+    "id": "lucius-beebe-memorial-library-(wakefield)-61",
     "library": "Lucius Beebe Memorial Library (Wakefield)"
   },
   {
@@ -2279,8 +2278,8 @@
     "library": "Saugus Public Library"
   },
   {
-    "title": "Science Heroes:  Digging it!",
-    "description": "SPECIAL S. T. E. A. M. GUEST PERFORMERUnearth your curiosity as we dig into the incredible science that’s all around us!\"Digging It!” features tons of audience interaction and opportunities for children to participate. &nbsp;Grades K-5Space is limited.…<a href=\"https://sauguspubliclibrary.assabetinteractive.com/calendar/science-heroes-digging-it/\" data-slug=\"science-heroes-digging-it\" class=\"event-description-excerpt-more\">Learn More</a>",
+    "title": "Science Heroes:  Digging it! ",
+    "description": "SPECIAL S. T. E. A. M. GUEST PERFORMERUnearth your curiosity as we dig into the incredible science that’s all around us!\"Digging It!” features tons of audience interaction and opportunities for children to participate. &nbsp;Recommended for Grades K-5Registration…<a href=\"https://sauguspubliclibrary.assabetinteractive.com/calendar/science-heroes-digging-it/\" data-slug=\"science-heroes-digging-it\" class=\"event-description-excerpt-more\">Learn More</a>",
     "date": "2026-12-29",
     "startTime": "10:00",
     "endTime": "10:45",
@@ -2647,24 +2646,13 @@
     "library": "Malden Public Library"
   },
   {
-    "title": "Toddler &amp; Preschool Storytime",
-    "description": "Parents and Caregivers are invited to participate in bringing toddlers and preschool aged children from 18 months to 5-years-old for an interactive storytime. &nbsp;&nbsp;",
-    "date": "2026-12-15",
-    "startTime": "10:00",
-    "endTime": "10:45",
-    "url": "https://maldenpubliclibrary.assabetinteractive.com/calendar/toddler-preschool-storytime-14/",
-    "audience": "Children",
-    "id": "malden-public-library-32",
-    "library": "Malden Public Library"
-  },
-  {
     "title": "ABCD Housing Outreach Drop-In",
     "description": "A representative from the ABCD Mobile Homeless Outreach Van will be at the Malden Public Library with resources for individuals struggling with housing. No appointment is required.",
     "date": "2026-12-15",
     "startTime": "11:00",
-    "endTime": "12:00",
+    "endTime": "13:00",
     "url": "https://maldenpubliclibrary.assabetinteractive.com/meeting-and-study-rooms/abcd-housing-outreach-drop-in/",
-    "id": "malden-public-library-33",
+    "id": "malden-public-library-32",
     "library": "Malden Public Library"
   },
   {
@@ -2675,7 +2663,7 @@
     "endTime": "19:00",
     "url": "https://maldenpubliclibrary.assabetinteractive.com/calendar/yarn-yap-31/",
     "audience": "Adults",
-    "id": "malden-public-library-34",
+    "id": "malden-public-library-33",
     "library": "Malden Public Library"
   },
   {
@@ -2683,7 +2671,7 @@
     "description": "The Children's Room will be closed for repairs. We apologize for any inconvenience.",
     "date": "2026-12-16",
     "url": "https://maldenpubliclibrary.assabetinteractive.com/calendar/childrens-room-closed/",
-    "id": "malden-public-library-35",
+    "id": "malden-public-library-34",
     "library": "Malden Public Library"
   },
   {
@@ -2694,7 +2682,7 @@
     "endTime": "12:30",
     "url": "https://maldenpubliclibrary.assabetinteractive.com/calendar/50-job-seekers-networking-group-40/",
     "audience": "Adults",
-    "id": "malden-public-library-36",
+    "id": "malden-public-library-35",
     "library": "Malden Public Library"
   },
   {
@@ -2705,7 +2693,7 @@
     "endTime": "14:00",
     "url": "https://maldenpubliclibrary.assabetinteractive.com/calendar/english-conversation-class-107/",
     "audience": "Adults",
-    "id": "malden-public-library-37",
+    "id": "malden-public-library-36",
     "library": "Malden Public Library"
   },
   {
@@ -2716,7 +2704,7 @@
     "endTime": "16:00",
     "url": "https://maldenpubliclibrary.assabetinteractive.com/calendar/converse-art-gallery-open-hours-187/",
     "audience": "Children",
-    "id": "malden-public-library-38",
+    "id": "malden-public-library-37",
     "library": "Malden Public Library"
   },
   {
@@ -2727,7 +2715,7 @@
     "endTime": "16:00",
     "url": "https://maldenpubliclibrary.assabetinteractive.com/calendar/local-history-hours-340/",
     "audience": "Children",
-    "id": "malden-public-library-39",
+    "id": "malden-public-library-38",
     "library": "Malden Public Library"
   },
   {
@@ -2738,7 +2726,7 @@
     "endTime": "20:00",
     "url": "https://maldenpubliclibrary.assabetinteractive.com/calendar/movie-night-tba-12/",
     "audience": "Adults",
-    "id": "malden-public-library-40",
+    "id": "malden-public-library-39",
     "library": "Malden Public Library"
   },
   {
@@ -2748,7 +2736,7 @@
     "startTime": "14:00",
     "endTime": "15:00",
     "url": "https://maldenpubliclibrary.assabetinteractive.com/meeting-and-study-rooms/tech-help-drop-in-65/",
-    "id": "malden-public-library-41",
+    "id": "malden-public-library-40",
     "library": "Malden Public Library"
   },
   {
@@ -2760,7 +2748,7 @@
     "url": "https://maldenpubliclibrary.assabetinteractive.com/calendar/young-adult-craft-cookie-decorations/",
     "audience": "Teens",
     "registrationRequired": true,
-    "id": "malden-public-library-42",
+    "id": "malden-public-library-41",
     "library": "Malden Public Library"
   },
   {
@@ -2772,7 +2760,7 @@
     "url": "https://maldenpubliclibrary.assabetinteractive.com/calendar/american-mahjong-for-beginners-2/",
     "audience": "Adults",
     "registrationRequired": true,
-    "id": "malden-public-library-43",
+    "id": "malden-public-library-42",
     "library": "Malden Public Library"
   },
   {
@@ -2784,7 +2772,7 @@
     "url": "https://maldenpubliclibrary.assabetinteractive.com/calendar/december-book-discussion-2/",
     "audience": "Adults",
     "registrationRequired": true,
-    "id": "malden-public-library-44",
+    "id": "malden-public-library-43",
     "library": "Malden Public Library"
   },
   {
@@ -2794,6 +2782,17 @@
     "startTime": "10:00",
     "endTime": "10:45",
     "url": "https://maldenpubliclibrary.assabetinteractive.com/calendar/fantastic-fridays-storytime-8/",
+    "audience": "Children",
+    "id": "malden-public-library-44",
+    "library": "Malden Public Library"
+  },
+  {
+    "title": "Converse Art Gallery - Open Hours",
+    "description": "Come explore the art collection in the Converse Memorial Building!",
+    "date": "2026-12-19",
+    "startTime": "14:00",
+    "endTime": "16:00",
+    "url": "https://maldenpubliclibrary.assabetinteractive.com/calendar/converse-art-gallery-open-hours-95/",
     "audience": "Children",
     "id": "malden-public-library-45",
     "library": "Malden Public Library"
@@ -2810,17 +2809,6 @@
     "library": "Malden Public Library"
   },
   {
-    "title": "Converse Art Gallery - Open Hours",
-    "description": "Come explore the art collection in the Converse Memorial Building!",
-    "date": "2026-12-19",
-    "startTime": "14:00",
-    "endTime": "16:00",
-    "url": "https://maldenpubliclibrary.assabetinteractive.com/calendar/converse-art-gallery-open-hours-95/",
-    "audience": "Children",
-    "id": "malden-public-library-47",
-    "library": "Malden Public Library"
-  },
-  {
     "title": "Local History Hours",
     "description": "Research anything and everything Malden",
     "date": "2026-12-21",
@@ -2828,7 +2816,7 @@
     "endTime": "20:00",
     "url": "https://maldenpubliclibrary.assabetinteractive.com/calendar/local-history-hours-224/",
     "audience": "Children",
-    "id": "malden-public-library-48",
+    "id": "malden-public-library-47",
     "library": "Malden Public Library"
   },
   {
@@ -2839,7 +2827,7 @@
     "endTime": "20:00",
     "url": "https://maldenpubliclibrary.assabetinteractive.com/calendar/drop-in-holiday-crafts-for-adults/",
     "audience": "Adults",
-    "id": "malden-public-library-49",
+    "id": "malden-public-library-48",
     "library": "Malden Public Library"
   },
   {
@@ -2849,7 +2837,7 @@
     "startTime": "10:00",
     "endTime": "12:00",
     "url": "https://maldenpubliclibrary.assabetinteractive.com/meeting-and-study-rooms/malden-office-of-housing-stability-drop-in-hours-6/",
-    "id": "malden-public-library-50",
+    "id": "malden-public-library-49",
     "library": "Malden Public Library"
   },
   {
@@ -2860,7 +2848,7 @@
     "endTime": "14:00",
     "url": "https://maldenpubliclibrary.assabetinteractive.com/calendar/english-conversation-class-108/",
     "audience": "Adults",
-    "id": "malden-public-library-51",
+    "id": "malden-public-library-50",
     "library": "Malden Public Library"
   },
   {
@@ -2871,7 +2859,7 @@
     "endTime": "16:00",
     "url": "https://maldenpubliclibrary.assabetinteractive.com/calendar/local-history-hours-341/",
     "audience": "Children",
-    "id": "malden-public-library-52",
+    "id": "malden-public-library-51",
     "library": "Malden Public Library"
   },
   {
@@ -2882,7 +2870,7 @@
     "endTime": "16:00",
     "url": "https://maldenpubliclibrary.assabetinteractive.com/calendar/converse-art-gallery-open-hours-188/",
     "audience": "Children",
-    "id": "malden-public-library-53",
+    "id": "malden-public-library-52",
     "library": "Malden Public Library"
   },
   {
@@ -2893,7 +2881,7 @@
     "endTime": "20:00",
     "url": "https://maldenpubliclibrary.assabetinteractive.com/calendar/local-history-hours-225/",
     "audience": "Children",
-    "id": "malden-public-library-54",
+    "id": "malden-public-library-53",
     "library": "Malden Public Library"
   },
   {
@@ -2904,7 +2892,7 @@
     "endTime": "14:00",
     "url": "https://maldenpubliclibrary.assabetinteractive.com/calendar/english-conversation-class-109/",
     "audience": "Adults",
-    "id": "malden-public-library-55",
+    "id": "malden-public-library-54",
     "library": "Malden Public Library"
   },
   {
@@ -2915,7 +2903,7 @@
     "endTime": "16:00",
     "url": "https://maldenpubliclibrary.assabetinteractive.com/calendar/local-history-hours-342/",
     "audience": "Children",
-    "id": "malden-public-library-56",
+    "id": "malden-public-library-55",
     "library": "Malden Public Library"
   },
   {
@@ -2926,7 +2914,7 @@
     "endTime": "16:00",
     "url": "https://maldenpubliclibrary.assabetinteractive.com/calendar/converse-art-gallery-open-hours-189/",
     "audience": "Children",
-    "id": "malden-public-library-57",
+    "id": "malden-public-library-56",
     "library": "Malden Public Library"
   },
   {
@@ -2936,7 +2924,7 @@
     "startTime": "14:00",
     "endTime": "15:00",
     "url": "https://maldenpubliclibrary.assabetinteractive.com/meeting-and-study-rooms/tech-help-drop-in-67/",
-    "id": "malden-public-library-58",
+    "id": "malden-public-library-57",
     "library": "Malden Public Library"
   },
   {
@@ -2946,7 +2934,7 @@
     "startTime": "18:00",
     "endTime": "21:00",
     "url": "https://maldenpubliclibrary.assabetinteractive.com/calendar/library-closes-at-6pm/",
-    "id": "malden-public-library-59",
+    "id": "malden-public-library-58",
     "library": "Malden Public Library"
   },
   {
@@ -2988,134 +2976,13 @@
   {
     "title": "Historic Library Tour",
     "description": "[Central Library in Copley Square] Join us for a public tour of the Central Library in Copley Square. This guided tour is a one-hour introduction to the history of the Boston Public Library—the first large free municipal library of the United States—and the art and architecture of its historic Central Library. Tours are limited to fifteen people per session. Registration is required; to reserve a spot on the tour, please register using the link on this page. If you are on a computer, the link to register can be found in the upper right corner of the page. If you are using a mobile device, scroll down to view the registration link.To ensure that tours remain accessible to the general public, organized groups and individual parties larger than five people are not permitted on public tours and should contact visit@bpl.org for more information about group visits. Public tours are one of many ways to experience the historic art and architecture of the Central Library. Please visit our website for more information about self-guided individual and group visits. If you are visiting with a large group, contact visit@bpl.org to learn more about our group visit options and register your visit with the Visitor Experience Office. Accessibility Notice: We strive to make our events accessible. To request a disability accommodation and/or language services, contact the department listed in the \"Contact Info\" pane on the right. Please allow at least two weeks to arrange accommodation.",
-    "date": "2026-12-15",
-    "startTime": "10:00",
-    "endTime": "11:00",
-    "url": "https://bpl.bibliocommons.com/events/6afcaa7fe2267c00335d088e",
-    "audience": "Adults",
-    "id": "boston-public-library-4",
-    "library": "Boston Public Library"
-  },
-  {
-    "title": "ESOL Chorus",
-    "description": "[Central Library in Copley Square] The English for Speakers of Other Languages (ESOL) Chorus provides adult students with an opportunity to make vocal music, improve their English language skills, and develop friendships with fellow community members — singers from Back Bay Chorale. Students will learn basic singing skills and songs in English. At the end of each class, they will have the opportunity to make new friends and practice their English conversation skills. No previous music skills are required, and all English learners are welcome. Please register for the class online. For more information, contact literacyservices@bpl.org or 617-859-2446. Presented in Partnership with the Back Bay Chorale. Accessibility Notice: We strive to make our events accessible. To request a disability accommodation and/or language services, contact the department listed in the \"Contact Info\" pane on the right. Please allow at least two weeks to arrange accommodation. Programming at the Boston Public Library is funded through private support. To learn more about supporting the Library, please visit the Boston Public Library Fund's website.",
-    "date": "2026-12-15",
-    "startTime": "10:30",
-    "endTime": "12:00",
-    "url": "https://bpl.bibliocommons.com/events/6a8701b246e4c80031cbcb06",
-    "audience": "Adults",
-    "id": "boston-public-library-5",
-    "library": "Boston Public Library"
-  },
-  {
-    "title": "All Ages Story Time (Ages 0-5)",
-    "description": "[Central Library in Copley Square] Join us for a fun story time for young children! Note: space may be limited. Ages 0-5. Accessibility Notice: We strive to make our events accessible. To request a disability accommodation and/or language services, please contact the Children's Room at mlevine@bpl.org or call (617) 859-2476. Please allow at least two weeks to arrange accommodation.",
-    "date": "2026-12-15",
-    "startTime": "10:30",
-    "endTime": "11:00",
-    "url": "https://bpl.bibliocommons.com/events/6af1ecf7901b02002cc89007",
-    "audience": "Children",
-    "id": "boston-public-library-6",
-    "library": "Boston Public Library"
-  },
-  {
-    "title": "Washington Room Drop-In Notary Services",
-    "description": "[Central Library in Copley Square] Come by any time during our open notary hours to get documents notarized. No appointment needed. Please note the following: All forms must be complete except for signatures to be notarized. Do NOT sign the form until you are in the presence of a notary.You and any other signers must have an up-to-date, government-issued photo ID with you, such as a passport, driver's license, or state ID.If your document(s) require witnesses, you must provide them yourself.If you need certified copies of documents notarized, please bring in the originals as well. There are photocopiers available for public use at all BPL locations.We can only notarize documents in English at this time. Accessibility Notice: We strive to make our events accessible. To request a disability accommodation and/or language services, contact the department listed in the \"Contact Info\" pane on the right. Please allow at least two weeks to arrange accommodation.",
-    "date": "2026-12-15",
-    "startTime": "11:30",
-    "endTime": "12:30",
-    "url": "https://bpl.bibliocommons.com/events/6b0460f8ec8cc5003a260d05",
-    "audience": "Adults",
-    "id": "boston-public-library-7",
-    "library": "Boston Public Library"
-  },
-  {
-    "title": "Exploring Short Stories: A Class for Adult English Learners",
-    "description": "[Central Library in Copley Square] Join us for a weekly short story reading class, designed for adult English learners. Intermediate to Advanced English level is required for this class. Registration is required, as space is limited. Accessibility Notice: We strive to make our events accessible. To request a disability accommodation and/or language services, contact the department listed in the \"Contact Info\" pane on the right. Please allow at least two weeks to arrange accommodation.",
-    "date": "2026-12-15",
-    "startTime": "13:00",
-    "endTime": "14:30",
-    "url": "https://bpl.bibliocommons.com/events/6a83123fd4b10d0030070087",
-    "audience": "Adults",
-    "id": "boston-public-library-8",
-    "library": "Boston Public Library"
-  },
-  {
-    "title": "Information Session for Adult English Learners",
-    "description": "[Central Library in Copley Square] Are you an adult English Language Learner looking for resources, support, and ways to practice? Join members of our Literacy Services team for an informal information session! This is your chance to: Talk with an instructor about how to register for grammar classes.Learn about our free, informal conversation practice groups (a great way to practice speaking and listening).Ask questions about local resources and programs for adult English learners. Please note - this session is designed to answer questions and connect you with resources - it is not a formal English class. Additional Resources for English Learners For more options, programs, and self-study tools available across the city and online, please explore the following resources: Literacy Resources for ESOL LearnersCity of Boston’s Adult Literacy InitiativeMassachusetts Adult Education Help DeskMango Languages online learning software (library card required)How to get a library card Accessibility Notice: We strive to make our events accessible. To request a disability accommodation and/or language services, contact the department listed in the \"Contact Info\" pane on the right. Please allow at least two weeks to arrange accommodation. Programming at the Boston Public Library is funded through private support. To learn more about supporting the Library, please visit the Boston Public Library Fund's website.",
-    "date": "2026-12-15",
-    "startTime": "15:00",
-    "endTime": "16:00",
-    "url": "https://bpl.bibliocommons.com/events/69528ee80fcac298bc3ac63d",
-    "audience": "Adults",
-    "id": "boston-public-library-9",
-    "library": "Boston Public Library"
-  },
-  {
-    "title": "Boston Teachers Union: Homework Help",
-    "description": "[Central Library in Copley Square] Visit the library and receive homework assistance from a Boston Public Schools teacher. This is a drop-in program; no registration is required to attend. This program is made possible through our partnership with the Boston Teachers Union (BTU). Accessibility Notice: We strive to make our events accessible. To request a disability accommodation and/or language services, please contact the Children's Room at mlevine@bpl.org or call (617) 859-2476. Please allow at least two weeks to arrange accommodation.",
-    "date": "2026-12-15",
-    "startTime": "16:00",
-    "endTime": "18:00",
-    "url": "https://bpl.bibliocommons.com/events/6a958f662dac6e003722eea7",
-    "audience": "Children",
-    "id": "boston-public-library-10",
-    "library": "Boston Public Library"
-  },
-  {
-    "title": "Drawing Club (Ages 6-12)",
-    "description": "[Central Library in Copley Square] Learn drawing techniques through video tutorials, books, and fun drawing games! We’ll have free drawing time and an opportunity to share your drawings with your friends at every session. Ages 6-12. Accessibility Notice: We strive to make our events accessible. To request a disability accommodation and/or language services, please contact the Children's Room at mlevine@bpl.org or call (617) 859-2476. Please allow at least two weeks to arrange accommodation.",
-    "date": "2026-12-15",
-    "startTime": "16:00",
-    "endTime": "16:45",
-    "url": "https://bpl.bibliocommons.com/events/6af1ee65377296003a521d88",
-    "audience": "Children",
-    "id": "boston-public-library-11",
-    "library": "Boston Public Library"
-  },
-  {
-    "title": "Historic Library Tour",
-    "description": "[Central Library in Copley Square] Join us for a public tour of the Central Library in Copley Square. This guided tour is a one-hour introduction to the history of the Boston Public Library—the first large free municipal library of the United States—and the art and architecture of its historic Central Library. Tours are limited to fifteen people per session. Registration is required; to reserve a spot on the tour, please register using the link on this page. If you are on a computer, the link to register can be found in the upper right corner of the page. If you are using a mobile device, scroll down to view the registration link.To ensure that tours remain accessible to the general public, organized groups and individual parties larger than five people are not permitted on public tours and should contact visit@bpl.org for more information about group visits. Public tours are one of many ways to experience the historic art and architecture of the Central Library. Please visit our website for more information about self-guided individual and group visits. If you are visiting with a large group, contact visit@bpl.org to learn more about our group visit options and register your visit with the Visitor Experience Office. Accessibility Notice: We strive to make our events accessible. To request a disability accommodation and/or language services, contact the department listed in the \"Contact Info\" pane on the right. Please allow at least two weeks to arrange accommodation.",
-    "date": "2026-12-15",
-    "startTime": "17:30",
-    "endTime": "18:30",
-    "url": "https://bpl.bibliocommons.com/events/6afcaa7fe2267c00335d088f",
-    "audience": "Adults",
-    "id": "boston-public-library-12",
-    "library": "Boston Public Library"
-  },
-  {
-    "title": "Drop-in ESOL Conversation Group (Level 2 and higher)",
-    "description": "[Central Library in Copley Square] Practice speaking English with other adult ESOL (English as a Second Language) learners in a relaxed and friendly group. This group is led by a volunteer instructor. To get the most out of this group and feel comfortable participating, a basic level of English speaking (Level 2+) is recommended.Registration is not required for this group. For any questions, please email the Literacy Services department at literacyservices@bpl.org or call us at 617-859-2446 and leave a message. Accessibility Notice: We strive to make our events accessible. To request a disability accommodation and/or language services, contact the department listed in the \"Contact Info\" pane on the right. Please allow at least two weeks to arrange accommodation.",
-    "date": "2026-12-15",
-    "startTime": "18:00",
-    "endTime": "19:30",
-    "url": "https://bpl.bibliocommons.com/events/6a0c6f0f3246e7b84b5006b5",
-    "audience": "Adults",
-    "id": "boston-public-library-13",
-    "library": "Boston Public Library"
-  },
-  {
-    "title": "Fantastic Books Book Group: The Immortal Life of Henrietta Lacks by Rebecca Skloot",
-    "description": "[Central Library in Copley Square] We are a book group that reads a wide variety of fiction and nonfiction. We meet on the *4th Tuesday of every month at 6:00 pm at the Central Library in Copley Square. Our December theme is \"Literary One Hit Wonders\" and we will be reading The Immortal Life of Henrietta Lacks by Rebecca Skloot.AVAILABILITY: Copies will be available for pick up at the Central Library Borrower Services desk after the previous month's discussion until they are gone, or you may place holds on other copies or formats via the library catalog. REGISTRATION: In order to receive the e-blasts for this book group, please fill out this form to subscribe. To be able to vote in the upcoming titles poll please register at least one week prior to the discussion date. You will then receive the Forward date reminder email that goes out one week prior to the discussion and the Afterward email that goes out after the discussion. There is no confirmation email or anything else you need to do to register.",
-    "date": "2026-12-15",
-    "startTime": "18:00",
-    "endTime": "19:00",
-    "url": "https://bpl.bibliocommons.com/events/6b070dcd3cb5e2009c1c889c",
-    "audience": "Adults",
-    "id": "boston-public-library-14",
-    "library": "Boston Public Library"
-  },
-  {
-    "title": "Historic Library Tour",
-    "description": "[Central Library in Copley Square] Join us for a public tour of the Central Library in Copley Square. This guided tour is a one-hour introduction to the history of the Boston Public Library—the first large free municipal library of the United States—and the art and architecture of its historic Central Library. Tours are limited to fifteen people per session. Registration is required; to reserve a spot on the tour, please register using the link on this page. If you are on a computer, the link to register can be found in the upper right corner of the page. If you are using a mobile device, scroll down to view the registration link.To ensure that tours remain accessible to the general public, organized groups and individual parties larger than five people are not permitted on public tours and should contact visit@bpl.org for more information about group visits. Public tours are one of many ways to experience the historic art and architecture of the Central Library. Please visit our website for more information about self-guided individual and group visits. If you are visiting with a large group, contact visit@bpl.org to learn more about our group visit options and register your visit with the Visitor Experience Office. Accessibility Notice: We strive to make our events accessible. To request a disability accommodation and/or language services, contact the department listed in the \"Contact Info\" pane on the right. Please allow at least two weeks to arrange accommodation.",
     "date": "2026-12-16",
     "startTime": "10:00",
     "endTime": "11:00",
     "url": "https://bpl.bibliocommons.com/events/6afcaa7fe2267c00335d0890",
     "audience": "Adults",
     "registrationRequired": true,
-    "id": "boston-public-library-15",
+    "id": "boston-public-library-4",
     "library": "Boston Public Library"
   },
   {
@@ -3126,7 +2993,7 @@
     "endTime": "12:00",
     "url": "https://bpl.bibliocommons.com/events/69946e668ef687c592a82c2d",
     "audience": "Adults",
-    "id": "boston-public-library-16",
+    "id": "boston-public-library-5",
     "library": "Boston Public Library"
   },
   {
@@ -3137,7 +3004,7 @@
     "endTime": "12:00",
     "url": "https://bpl.bibliocommons.com/events/6b00628a0f200f1859861f06",
     "audience": "Adults",
-    "id": "boston-public-library-17",
+    "id": "boston-public-library-6",
     "library": "Boston Public Library"
   },
   {
@@ -3148,7 +3015,7 @@
     "endTime": "15:30",
     "url": "https://bpl.bibliocommons.com/events/6a8ef66a29a7dd0d6746bd65",
     "audience": "Adults",
-    "id": "boston-public-library-18",
+    "id": "boston-public-library-7",
     "library": "Boston Public Library"
   },
   {
@@ -3159,7 +3026,7 @@
     "endTime": "16:00",
     "url": "https://bpl.bibliocommons.com/events/6af1ed25901b02002cc89017",
     "audience": "Children",
-    "id": "boston-public-library-19",
+    "id": "boston-public-library-8",
     "library": "Boston Public Library"
   },
   {
@@ -3170,7 +3037,7 @@
     "endTime": "18:00",
     "url": "https://bpl.bibliocommons.com/events/6a958f662dac6e003722eea8",
     "audience": "Children",
-    "id": "boston-public-library-20",
+    "id": "boston-public-library-9",
     "library": "Boston Public Library"
   },
   {
@@ -3181,7 +3048,7 @@
     "endTime": "18:00",
     "url": "https://bpl.bibliocommons.com/events/6b0998f66aa6bd003a30b8c2",
     "audience": "Teens",
-    "id": "boston-public-library-21",
+    "id": "boston-public-library-10",
     "library": "Boston Public Library"
   },
   {
@@ -3192,7 +3059,7 @@
     "endTime": "18:30",
     "url": "https://bpl.bibliocommons.com/events/6afcaa7fe2267c00335d0891",
     "audience": "Adults",
-    "id": "boston-public-library-22",
+    "id": "boston-public-library-11",
     "library": "Boston Public Library"
   },
   {
@@ -3203,7 +3070,7 @@
     "endTime": "19:30",
     "url": "https://bpl.bibliocommons.com/events/6b0f1d6add9a8c0062773e96",
     "audience": "Adults",
-    "id": "boston-public-library-23",
+    "id": "boston-public-library-12",
     "library": "Boston Public Library"
   },
   {
@@ -3214,7 +3081,7 @@
     "endTime": "11:00",
     "url": "https://bpl.bibliocommons.com/events/6afcaa7fe2267c00335d0892",
     "audience": "Adults",
-    "id": "boston-public-library-24",
+    "id": "boston-public-library-13",
     "library": "Boston Public Library"
   },
   {
@@ -3225,7 +3092,7 @@
     "endTime": "11:00",
     "url": "https://bpl.bibliocommons.com/events/6af1ed31de685359098f00cb",
     "audience": "Children",
-    "id": "boston-public-library-25",
+    "id": "boston-public-library-14",
     "library": "Boston Public Library"
   },
   {
@@ -3236,18 +3103,18 @@
     "endTime": "16:30",
     "url": "https://bpl.bibliocommons.com/events/699883d181b67dfe32a7a19f",
     "audience": "Adults",
-    "id": "boston-public-library-26",
+    "id": "boston-public-library-15",
     "library": "Boston Public Library"
   },
   {
     "title": "Video Game Tournament: Nintendo World Championships - NES Edition [#Teencentral]",
-    "description": "[Central Library in Copley Square] Come test your skills and speed. Nintendo World Championships: NES Edition is a fast paced speed running game for the Nintendo Switch that challenges players to complete short, bite sized moments from 13 classic NES games.",
+    "description": "[Central Library in Copley Square] Come test your video games skills and speed to win prizes and earn bragging rights! Nintendo World Championships: NES Edition is a fast-paced speed running game for the Nintendo Switch that challenges players to complete short, bite-sized moments from 13 classic NES games.",
     "date": "2026-12-17",
     "startTime": "15:00",
     "endTime": "16:00",
     "url": "https://bpl.bibliocommons.com/events/6af88c756d7b4d002c674d12",
     "audience": "Teens",
-    "id": "boston-public-library-27",
+    "id": "boston-public-library-16",
     "library": "Boston Public Library"
   },
   {
@@ -3258,7 +3125,7 @@
     "endTime": "16:15",
     "url": "https://bpl.bibliocommons.com/events/6af1ee49377296003a521d68",
     "audience": "Children",
-    "id": "boston-public-library-28",
+    "id": "boston-public-library-17",
     "library": "Boston Public Library"
   },
   {
@@ -3269,7 +3136,7 @@
     "endTime": "18:00",
     "url": "https://bpl.bibliocommons.com/events/6a958f662dac6e003722eea9",
     "audience": "Children",
-    "id": "boston-public-library-29",
+    "id": "boston-public-library-18",
     "library": "Boston Public Library"
   },
   {
@@ -3280,7 +3147,7 @@
     "endTime": "19:30",
     "url": "https://bpl.bibliocommons.com/events/6aff0a600ad4ed003a044a71",
     "audience": "Adults",
-    "id": "boston-public-library-30",
+    "id": "boston-public-library-19",
     "library": "Boston Public Library"
   },
   {
@@ -3291,7 +3158,7 @@
     "endTime": "18:30",
     "url": "https://bpl.bibliocommons.com/events/6afca9ffd7e98e002c5375b7",
     "audience": "Adults",
-    "id": "boston-public-library-31",
+    "id": "boston-public-library-20",
     "library": "Boston Public Library"
   },
   {
@@ -3302,7 +3169,7 @@
     "endTime": "11:00",
     "url": "https://bpl.bibliocommons.com/events/6afcaa7fe2267c00335d0893",
     "audience": "Adults",
-    "id": "boston-public-library-32",
+    "id": "boston-public-library-21",
     "library": "Boston Public Library"
   },
   {
@@ -3313,7 +3180,7 @@
     "endTime": "12:30",
     "url": "https://bpl.bibliocommons.com/events/68c8141869ae02914fa62265",
     "audience": "Adults",
-    "id": "boston-public-library-33",
+    "id": "boston-public-library-22",
     "library": "Boston Public Library"
   },
   {
@@ -3324,7 +3191,7 @@
     "endTime": "11:15",
     "url": "https://bpl.bibliocommons.com/events/6af1ecc7ebad2200454b6a0a",
     "audience": "Children",
-    "id": "boston-public-library-34",
+    "id": "boston-public-library-23",
     "library": "Boston Public Library"
   },
   {
@@ -3335,7 +3202,7 @@
     "endTime": "12:30",
     "url": "https://bpl.bibliocommons.com/events/6989f7708d5e2d09335e06d6",
     "audience": "Adults",
-    "id": "boston-public-library-35",
+    "id": "boston-public-library-24",
     "library": "Boston Public Library"
   },
   {
@@ -3346,7 +3213,7 @@
     "endTime": "12:00",
     "url": "https://bpl.bibliocommons.com/events/6b12ce76821b6e002c0fe419",
     "audience": "Adults",
-    "id": "boston-public-library-36",
+    "id": "boston-public-library-25",
     "library": "Boston Public Library"
   },
   {
@@ -3357,7 +3224,7 @@
     "endTime": "15:00",
     "url": "https://bpl.bibliocommons.com/events/6b04b100d164f314d93dc82f",
     "audience": "Adults",
-    "id": "boston-public-library-37",
+    "id": "boston-public-library-26",
     "library": "Boston Public Library"
   },
   {
@@ -3368,7 +3235,7 @@
     "endTime": "17:00",
     "url": "https://bpl.bibliocommons.com/events/6b045482d164f314d93dab67",
     "audience": "Teens",
-    "id": "boston-public-library-38",
+    "id": "boston-public-library-27",
     "library": "Boston Public Library"
   },
   {
@@ -3379,7 +3246,7 @@
     "endTime": "16:00",
     "url": "https://bpl.bibliocommons.com/events/6a0c6f07e8af4a2f00738613",
     "audience": "Adults",
-    "id": "boston-public-library-39",
+    "id": "boston-public-library-28",
     "library": "Boston Public Library"
   },
   {
@@ -3390,7 +3257,7 @@
     "endTime": "16:15",
     "url": "https://bpl.bibliocommons.com/events/6af1ee41ebad2200454b6b10",
     "audience": "Children",
-    "id": "boston-public-library-40",
+    "id": "boston-public-library-29",
     "library": "Boston Public Library"
   },
   {
@@ -3401,7 +3268,7 @@
     "endTime": "10:30",
     "url": "https://bpl.bibliocommons.com/events/6af1ee1dde685359098f010b",
     "audience": "Children",
-    "id": "boston-public-library-41",
+    "id": "boston-public-library-30",
     "library": "Boston Public Library"
   },
   {
@@ -3412,7 +3279,7 @@
     "endTime": "15:00",
     "url": "https://bpl.bibliocommons.com/events/6b05a0eef018c300334528a3",
     "audience": "Teens",
-    "id": "boston-public-library-42",
+    "id": "boston-public-library-31",
     "library": "Boston Public Library"
   },
   {
@@ -3423,7 +3290,7 @@
     "endTime": "12:00",
     "url": "https://bpl.bibliocommons.com/events/6a0c6edd17731928001ac13e",
     "audience": "Adults",
-    "id": "boston-public-library-43",
+    "id": "boston-public-library-32",
     "library": "Boston Public Library"
   },
   {
@@ -3434,7 +3301,7 @@
     "endTime": "15:30",
     "url": "https://bpl.bibliocommons.com/events/69d01ef24dacf581ff866719",
     "audience": "Adults",
-    "id": "boston-public-library-44",
+    "id": "boston-public-library-33",
     "library": "Boston Public Library"
   },
   {
@@ -3445,7 +3312,7 @@
     "endTime": "16:15",
     "url": "https://bpl.bibliocommons.com/events/6af1ee78377296003a521d8b",
     "audience": "Children",
-    "id": "boston-public-library-45",
+    "id": "boston-public-library-34",
     "library": "Boston Public Library"
   },
   {
@@ -3456,7 +3323,7 @@
     "endTime": "16:00",
     "url": "https://bpl.bibliocommons.com/events/6af1ee6cebad2200454b6b22",
     "audience": "Children",
-    "id": "boston-public-library-46",
+    "id": "boston-public-library-35",
     "library": "Boston Public Library"
   },
   {
@@ -3467,7 +3334,7 @@
     "endTime": "11:00",
     "url": "https://bpl.bibliocommons.com/events/6afcaa7fe2267c00335d0894",
     "audience": "Adults",
-    "id": "boston-public-library-47",
+    "id": "boston-public-library-36",
     "library": "Boston Public Library"
   },
   {
@@ -3478,7 +3345,7 @@
     "endTime": "18:00",
     "url": "https://bpl.bibliocommons.com/events/6aff5d8c69e1ca1858491ef7",
     "audience": "Teens",
-    "id": "boston-public-library-48",
+    "id": "boston-public-library-37",
     "library": "Boston Public Library"
   },
   {
@@ -3489,7 +3356,7 @@
     "endTime": "16:15",
     "url": "https://bpl.bibliocommons.com/events/6afb58b832ce6d08d54b3458",
     "audience": "Children",
-    "id": "boston-public-library-49",
+    "id": "boston-public-library-38",
     "library": "Boston Public Library"
   },
   {
@@ -3500,7 +3367,7 @@
     "endTime": "18:00",
     "url": "https://bpl.bibliocommons.com/events/6a958f662dac6e003722eeaa",
     "audience": "Children",
-    "id": "boston-public-library-50",
+    "id": "boston-public-library-39",
     "library": "Boston Public Library"
   },
   {
@@ -3512,7 +3379,7 @@
     "url": "https://bpl.bibliocommons.com/events/6afcaa7fe2267c00335d0895",
     "audience": "Adults",
     "registrationRequired": true,
-    "id": "boston-public-library-51",
+    "id": "boston-public-library-40",
     "library": "Boston Public Library"
   },
   {
@@ -3523,7 +3390,7 @@
     "endTime": "20:00",
     "url": "https://bpl.bibliocommons.com/events/6b10622d6c2ff6003a121e01",
     "audience": "Adults",
-    "id": "boston-public-library-52",
+    "id": "boston-public-library-41",
     "library": "Boston Public Library"
   },
   {
@@ -3534,7 +3401,7 @@
     "endTime": "11:00",
     "url": "https://bpl.bibliocommons.com/events/6afcaa7fe2267c00335d0896",
     "audience": "Adults",
-    "id": "boston-public-library-53",
+    "id": "boston-public-library-42",
     "library": "Boston Public Library"
   },
   {
@@ -3545,7 +3412,7 @@
     "endTime": "11:00",
     "url": "https://bpl.bibliocommons.com/events/6af1ecf7901b02002cc89008",
     "audience": "Children",
-    "id": "boston-public-library-54",
+    "id": "boston-public-library-43",
     "library": "Boston Public Library"
   },
   {
@@ -3556,7 +3423,7 @@
     "endTime": "12:30",
     "url": "https://bpl.bibliocommons.com/events/6b0460f8ec8cc5003a260d06",
     "audience": "Adults",
-    "id": "boston-public-library-55",
+    "id": "boston-public-library-44",
     "library": "Boston Public Library"
   },
   {
@@ -3567,7 +3434,7 @@
     "endTime": "14:00",
     "url": "https://bpl.bibliocommons.com/events/6b009d6e4ec0691f07af8f6c",
     "audience": "Adults",
-    "id": "boston-public-library-56",
+    "id": "boston-public-library-45",
     "library": "Boston Public Library"
   },
   {
@@ -3578,7 +3445,7 @@
     "endTime": "14:30",
     "url": "https://bpl.bibliocommons.com/events/6a83123fd4b10d0030070088",
     "audience": "Adults",
-    "id": "boston-public-library-57",
+    "id": "boston-public-library-46",
     "library": "Boston Public Library"
   },
   {
@@ -3589,7 +3456,7 @@
     "endTime": "16:00",
     "url": "https://bpl.bibliocommons.com/events/69528ee80fcac298bc3ac63e",
     "audience": "Adults",
-    "id": "boston-public-library-58",
+    "id": "boston-public-library-47",
     "library": "Boston Public Library"
   },
   {
@@ -3600,7 +3467,7 @@
     "endTime": "16:00",
     "url": "https://bpl.bibliocommons.com/events/6b12ce7f821b6e002c0fe41b",
     "audience": "Adults",
-    "id": "boston-public-library-59",
+    "id": "boston-public-library-48",
     "library": "Boston Public Library"
   },
   {
@@ -3611,7 +3478,7 @@
     "endTime": "16:15",
     "url": "https://bpl.bibliocommons.com/events/6afb58c132ce6d08d54b345b",
     "audience": "Children",
-    "id": "boston-public-library-60",
+    "id": "boston-public-library-49",
     "library": "Boston Public Library"
   },
   {
@@ -3622,7 +3489,7 @@
     "endTime": "18:00",
     "url": "https://bpl.bibliocommons.com/events/6a958f662dac6e003722eeab",
     "audience": "Children",
-    "id": "boston-public-library-61",
+    "id": "boston-public-library-50",
     "library": "Boston Public Library"
   },
   {
@@ -3633,7 +3500,7 @@
     "endTime": "18:30",
     "url": "https://bpl.bibliocommons.com/events/6afcaa7fe2267c00335d0897",
     "audience": "Adults",
-    "id": "boston-public-library-62",
+    "id": "boston-public-library-51",
     "library": "Boston Public Library"
   },
   {
@@ -3644,7 +3511,7 @@
     "endTime": "19:30",
     "url": "https://bpl.bibliocommons.com/events/6a0c6f0f3246e7b84b5006b6",
     "audience": "Adults",
-    "id": "boston-public-library-63",
+    "id": "boston-public-library-52",
     "library": "Boston Public Library"
   },
   {
@@ -3655,7 +3522,7 @@
     "endTime": "11:00",
     "url": "https://bpl.bibliocommons.com/events/6afcaa7fe2267c00335d0898",
     "audience": "Adults",
-    "id": "boston-public-library-64",
+    "id": "boston-public-library-53",
     "library": "Boston Public Library"
   },
   {
@@ -3666,7 +3533,7 @@
     "endTime": "12:00",
     "url": "https://bpl.bibliocommons.com/events/69946e668ef687c592a82c2e",
     "audience": "Adults",
-    "id": "boston-public-library-65",
+    "id": "boston-public-library-54",
     "library": "Boston Public Library"
   },
   {
@@ -3677,7 +3544,7 @@
     "endTime": "13:00",
     "url": "https://bpl.bibliocommons.com/events/6afca9960ad4ed003a03d8b5",
     "audience": "Adults",
-    "id": "boston-public-library-66",
+    "id": "boston-public-library-55",
     "library": "Boston Public Library"
   },
   {
@@ -3688,7 +3555,7 @@
     "endTime": "16:00",
     "url": "https://bpl.bibliocommons.com/events/6af1ed25901b02002cc89018",
     "audience": "Children",
-    "id": "boston-public-library-67",
+    "id": "boston-public-library-56",
     "library": "Boston Public Library"
   },
   {
@@ -3699,7 +3566,7 @@
     "endTime": "11:00",
     "url": "https://bpl.bibliocommons.com/events/6afca960d7e98e002c537581",
     "audience": "Adults",
-    "id": "boston-public-library-68",
+    "id": "boston-public-library-57",
     "library": "Boston Public Library"
   },
   {
@@ -3710,7 +3577,7 @@
     "endTime": "11:00",
     "url": "https://bpl.bibliocommons.com/events/6af1ed31de685359098f00cc",
     "audience": "Children",
-    "id": "boston-public-library-69",
+    "id": "boston-public-library-58",
     "library": "Boston Public Library"
   },
   {
@@ -3721,7 +3588,7 @@
     "endTime": "16:00",
     "url": "https://bpl.bibliocommons.com/events/6af608ee22b92c0041a958c3",
     "audience": "Adults",
-    "id": "boston-public-library-70",
+    "id": "boston-public-library-59",
     "library": "Boston Public Library"
   },
   {
@@ -3732,7 +3599,7 @@
     "endTime": "16:15",
     "url": "https://bpl.bibliocommons.com/events/6af1ee06ebad2200454b6a6e",
     "audience": "Children",
-    "id": "boston-public-library-71",
+    "id": "boston-public-library-60",
     "library": "Boston Public Library"
   },
   {
@@ -3743,7 +3610,7 @@
     "endTime": "16:00",
     "url": "https://bpl.bibliocommons.com/events/6af1ee6cebad2200454b6b23",
     "audience": "Children",
-    "id": "boston-public-library-72",
+    "id": "boston-public-library-61",
     "library": "Boston Public Library"
   },
   {
@@ -3754,7 +3621,7 @@
     "endTime": "11:00",
     "url": "https://bpl.bibliocommons.com/events/6afcaa7fe2267c00335d0899",
     "audience": "Adults",
-    "id": "boston-public-library-73",
+    "id": "boston-public-library-62",
     "library": "Boston Public Library"
   },
   {
@@ -3765,7 +3632,7 @@
     "endTime": "16:15",
     "url": "https://bpl.bibliocommons.com/events/6afb58b832ce6d08d54b3459",
     "audience": "Children",
-    "id": "boston-public-library-74",
+    "id": "boston-public-library-63",
     "library": "Boston Public Library"
   },
   {
@@ -3776,7 +3643,7 @@
     "endTime": "18:30",
     "url": "https://bpl.bibliocommons.com/events/6afcaa7fe2267c00335d089a",
     "audience": "Adults",
-    "id": "boston-public-library-75",
+    "id": "boston-public-library-64",
     "library": "Boston Public Library"
   },
   {
@@ -3787,7 +3654,7 @@
     "endTime": "11:00",
     "url": "https://bpl.bibliocommons.com/events/6afcaa7fe2267c00335d089b",
     "audience": "Adults",
-    "id": "boston-public-library-76",
+    "id": "boston-public-library-65",
     "library": "Boston Public Library"
   },
   {
@@ -3798,7 +3665,7 @@
     "endTime": "11:00",
     "url": "https://bpl.bibliocommons.com/events/6af1ecf7901b02002cc89009",
     "audience": "Children",
-    "id": "boston-public-library-77",
+    "id": "boston-public-library-66",
     "library": "Boston Public Library"
   },
   {
@@ -3809,7 +3676,7 @@
     "endTime": "12:30",
     "url": "https://bpl.bibliocommons.com/events/6b0460f8ec8cc5003a260d07",
     "audience": "Adults",
-    "id": "boston-public-library-78",
+    "id": "boston-public-library-67",
     "library": "Boston Public Library"
   },
   {
@@ -3820,7 +3687,7 @@
     "endTime": "14:00",
     "url": "https://bpl.bibliocommons.com/events/6b05d81789591f003acc882b",
     "audience": "Adults",
-    "id": "boston-public-library-79",
+    "id": "boston-public-library-68",
     "library": "Boston Public Library"
   },
   {
@@ -3831,7 +3698,7 @@
     "endTime": "16:00",
     "url": "https://bpl.bibliocommons.com/events/69528ee80fcac298bc3ac63f",
     "audience": "Adults",
-    "id": "boston-public-library-80",
+    "id": "boston-public-library-69",
     "library": "Boston Public Library"
   },
   {
@@ -3842,7 +3709,7 @@
     "endTime": "16:30",
     "url": "https://bpl.bibliocommons.com/events/6b05d97d89591f003acc8847",
     "audience": "Teens",
-    "id": "boston-public-library-81",
+    "id": "boston-public-library-70",
     "library": "Boston Public Library"
   },
   {
@@ -3853,7 +3720,7 @@
     "endTime": "16:00",
     "url": "https://bpl.bibliocommons.com/events/6b12ce8912cb5700450c29f0",
     "audience": "Adults",
-    "id": "boston-public-library-82",
+    "id": "boston-public-library-71",
     "library": "Boston Public Library"
   },
   {
@@ -3864,7 +3731,7 @@
     "endTime": "16:15",
     "url": "https://bpl.bibliocommons.com/events/6afb58c132ce6d08d54b345c",
     "audience": "Children",
-    "id": "boston-public-library-83",
+    "id": "boston-public-library-72",
     "library": "Boston Public Library"
   },
   {
@@ -3875,7 +3742,7 @@
     "endTime": "18:30",
     "url": "https://bpl.bibliocommons.com/events/6afcaa7fe2267c00335d089c",
     "audience": "Adults",
-    "id": "boston-public-library-84",
+    "id": "boston-public-library-73",
     "library": "Boston Public Library"
   },
   {
@@ -3886,7 +3753,7 @@
     "endTime": "19:30",
     "url": "https://bpl.bibliocommons.com/events/6a0c6f0f3246e7b84b5006b7",
     "audience": "Adults",
-    "id": "boston-public-library-85",
+    "id": "boston-public-library-74",
     "library": "Boston Public Library"
   },
   {
@@ -3897,7 +3764,7 @@
     "endTime": "11:00",
     "url": "https://bpl.bibliocommons.com/events/6afcaa7fe2267c00335d089d",
     "audience": "Adults",
-    "id": "boston-public-library-86",
+    "id": "boston-public-library-75",
     "library": "Boston Public Library"
   },
   {
@@ -3908,7 +3775,7 @@
     "endTime": "12:00",
     "url": "https://bpl.bibliocommons.com/events/69946e668ef687c592a82c2f",
     "audience": "Adults",
-    "id": "boston-public-library-87",
+    "id": "boston-public-library-76",
     "library": "Boston Public Library"
   },
   {
@@ -3919,7 +3786,7 @@
     "endTime": "13:00",
     "url": "https://bpl.bibliocommons.com/events/6afca9490ad4ed003a03d8a4",
     "audience": "Adults",
-    "id": "boston-public-library-88",
+    "id": "boston-public-library-77",
     "library": "Boston Public Library"
   },
   {
@@ -3930,7 +3797,7 @@
     "endTime": "16:00",
     "url": "https://bpl.bibliocommons.com/events/6af1ed25901b02002cc89019",
     "audience": "Children",
-    "id": "boston-public-library-89",
+    "id": "boston-public-library-78",
     "library": "Boston Public Library"
   },
   {
@@ -3941,7 +3808,7 @@
     "endTime": "11:00",
     "url": "https://bpl.bibliocommons.com/events/6af1ed31de685359098f00cd",
     "audience": "Children",
-    "id": "boston-public-library-90",
+    "id": "boston-public-library-79",
     "library": "Boston Public Library"
   },
   {
@@ -3952,7 +3819,7 @@
     "endTime": "16:00",
     "url": "https://bpl.bibliocommons.com/events/6adfab3f035faf0033df24dc",
     "audience": "Adults",
-    "id": "boston-public-library-91",
+    "id": "boston-public-library-80",
     "library": "Boston Public Library"
   },
   {
@@ -3963,7 +3830,7 @@
     "endTime": "16:15",
     "url": "https://bpl.bibliocommons.com/events/6af20e0e901b02002cc89b5f",
     "audience": "Children",
-    "id": "boston-public-library-92",
+    "id": "boston-public-library-81",
     "library": "Boston Public Library"
   },
   {
@@ -3974,7 +3841,18 @@
     "endTime": "11:15",
     "url": "https://bpl.bibliocommons.com/events/6b203cafbc2a230033572e81",
     "audience": "Children",
-    "id": "boston-public-library-93",
+    "id": "boston-public-library-82",
+    "library": "Boston Public Library"
+  },
+  {
+    "title": "LEGO Club (Ages 3-12)",
+    "description": "[Central Library in Copley Square] Build, play, and stretch your creativity with LEGO and DUPLO blocks! Ages 3-12. Accessibility Notice: We strive to make our events accessible. To request a disability accommodation and/or language services, please contact the Children's Room at mlevine@bpl.org or call (617) 859-2476. Please allow at least two weeks to arrange accommodation..Programming at the Boston Public Library is funded through private support. To learn more about supporting the library, please visit the Boston Public Library Fund's website: bplfund.org.",
+    "date": "2027-01-01",
+    "startTime": "15:30",
+    "endTime": "16:15",
+    "url": "https://bpl.bibliocommons.com/events/6b214b856c2ff6003a153071",
+    "audience": "Children",
+    "id": "boston-public-library-83",
     "library": "Boston Public Library"
   },
   {
@@ -3985,7 +3863,7 @@
     "endTime": "16:00",
     "url": "https://bpl.bibliocommons.com/events/6b12ceb4821b6e002c0fe41f",
     "audience": "Adults",
-    "id": "boston-public-library-94",
+    "id": "boston-public-library-84",
     "library": "Boston Public Library"
   },
   {
@@ -3996,7 +3874,7 @@
     "endTime": "16:15",
     "url": "https://bpl.bibliocommons.com/events/6b202196a2cc91003a56614c",
     "audience": "Children",
-    "id": "boston-public-library-95",
+    "id": "boston-public-library-85",
     "library": "Boston Public Library"
   },
   {
@@ -4007,7 +3885,7 @@
     "endTime": "16:00",
     "url": "https://bpl.bibliocommons.com/events/6b20219d12cb5700450ea1e6",
     "audience": "Children",
-    "id": "boston-public-library-96",
+    "id": "boston-public-library-86",
     "library": "Boston Public Library"
   },
   {
@@ -4018,7 +3896,7 @@
     "endTime": "11:30",
     "url": "https://bpl.bibliocommons.com/events/6b2021a4821b6e002c125e3f",
     "audience": "Children",
-    "id": "boston-public-library-97",
+    "id": "boston-public-library-87",
     "library": "Boston Public Library"
   },
   {
@@ -4029,7 +3907,7 @@
     "endTime": "18:00",
     "url": "https://bpl.bibliocommons.com/events/6a958f662dac6e003722eeac",
     "audience": "Children",
-    "id": "boston-public-library-98",
+    "id": "boston-public-library-88",
     "library": "Boston Public Library"
   },
   {
@@ -4040,7 +3918,7 @@
     "endTime": "17:30",
     "url": "https://bpl.bibliocommons.com/events/6afdcd066d7b4d002c67bbcf",
     "audience": "Adults",
-    "id": "boston-public-library-99",
+    "id": "boston-public-library-89",
     "library": "Boston Public Library"
   },
   {
@@ -4051,7 +3929,7 @@
     "endTime": "16:45",
     "url": "https://bpl.bibliocommons.com/events/6b2021d1a2cc91003a56618a",
     "audience": "Children",
-    "id": "boston-public-library-100",
+    "id": "boston-public-library-90",
     "library": "Boston Public Library"
   },
   {
@@ -4062,7 +3940,7 @@
     "endTime": "11:00",
     "url": "https://bpl.bibliocommons.com/events/6b203ccea2cc91003a566b6f",
     "audience": "Children",
-    "id": "boston-public-library-101",
+    "id": "boston-public-library-91",
     "library": "Boston Public Library"
   },
   {
@@ -4073,7 +3951,7 @@
     "endTime": "18:00",
     "url": "https://bpl.bibliocommons.com/events/6afdcd60e14c170074ff60b2",
     "audience": "Teens",
-    "id": "boston-public-library-102",
+    "id": "boston-public-library-92",
     "library": "Boston Public Library"
   },
   {
@@ -4084,7 +3962,7 @@
     "endTime": "18:00",
     "url": "https://bpl.bibliocommons.com/events/6a958f662dac6e003722eead",
     "audience": "Children",
-    "id": "boston-public-library-103",
+    "id": "boston-public-library-93",
     "library": "Boston Public Library"
   },
   {
@@ -4095,7 +3973,7 @@
     "endTime": "16:45",
     "url": "https://bpl.bibliocommons.com/events/6b203cdda2cc91003a566b7e",
     "audience": "Children",
-    "id": "boston-public-library-104",
+    "id": "boston-public-library-94",
     "library": "Boston Public Library"
   },
   {
@@ -4106,7 +3984,7 @@
     "endTime": "11:00",
     "url": "https://bpl.bibliocommons.com/events/6b203cbb12cb5700450eab42",
     "audience": "Children",
-    "id": "boston-public-library-105",
+    "id": "boston-public-library-95",
     "library": "Boston Public Library"
   },
   {
@@ -4117,7 +3995,7 @@
     "endTime": "16:00",
     "url": "https://bpl.bibliocommons.com/events/6b203cd3a2cc91003a566b78",
     "audience": "Children",
-    "id": "boston-public-library-106",
+    "id": "boston-public-library-96",
     "library": "Boston Public Library"
   },
   {
@@ -4128,7 +4006,7 @@
     "endTime": "18:00",
     "url": "https://bpl.bibliocommons.com/events/6a958f662dac6e003722eeae",
     "audience": "Children",
-    "id": "boston-public-library-107",
+    "id": "boston-public-library-97",
     "library": "Boston Public Library"
   },
   {
@@ -4139,7 +4017,7 @@
     "endTime": "11:00",
     "url": "https://bpl.bibliocommons.com/events/6b203ce6bc2a230033572e8e",
     "audience": "Children",
-    "id": "boston-public-library-108",
+    "id": "boston-public-library-98",
     "library": "Boston Public Library"
   },
   {
@@ -4150,7 +4028,7 @@
     "endTime": "16:15",
     "url": "https://bpl.bibliocommons.com/events/6b203d2abc2a230033572edd",
     "audience": "Children",
-    "id": "boston-public-library-109",
+    "id": "boston-public-library-99",
     "library": "Boston Public Library"
   },
   {
@@ -4161,7 +4039,7 @@
     "endTime": "18:00",
     "url": "https://bpl.bibliocommons.com/events/6a958f662dac6e003722eeaf",
     "audience": "Children",
-    "id": "boston-public-library-110",
+    "id": "boston-public-library-100",
     "library": "Boston Public Library"
   },
   {
@@ -4172,7 +4050,7 @@
     "endTime": "19:45",
     "url": "https://bpl.bibliocommons.com/events/6b10621a6c2ff6003a121dfa",
     "audience": "Adults",
-    "id": "boston-public-library-111",
+    "id": "boston-public-library-101",
     "library": "Boston Public Library"
   },
   {
@@ -4183,7 +4061,7 @@
     "endTime": "19:00",
     "url": "https://bpl.bibliocommons.com/events/6aee191e9dbc2b002c93d186",
     "audience": "Adults",
-    "id": "boston-public-library-112",
+    "id": "boston-public-library-102",
     "library": "Boston Public Library"
   },
   {
@@ -4194,7 +4072,7 @@
     "endTime": "11:15",
     "url": "https://bpl.bibliocommons.com/events/6b203cafbc2a230033572e82",
     "audience": "Children",
-    "id": "boston-public-library-113",
+    "id": "boston-public-library-103",
     "library": "Boston Public Library"
   },
   {
@@ -4205,7 +4083,18 @@
     "endTime": "16:00",
     "url": "https://bpl.bibliocommons.com/events/6b104c1d7716d90049f1af28",
     "audience": "Adults",
-    "id": "boston-public-library-114",
+    "id": "boston-public-library-104",
+    "library": "Boston Public Library"
+  },
+  {
+    "title": "LEGO Club (Ages 3-12)",
+    "description": "[Central Library in Copley Square] Build, play, and stretch your creativity with LEGO and DUPLO blocks! Ages 3-12. Accessibility Notice: We strive to make our events accessible. To request a disability accommodation and/or language services, please contact the Children's Room at mlevine@bpl.org or call (617) 859-2476. Please allow at least two weeks to arrange accommodation..Programming at the Boston Public Library is funded through private support. To learn more about supporting the library, please visit the Boston Public Library Fund's website: bplfund.org.",
+    "date": "2027-01-08",
+    "startTime": "15:30",
+    "endTime": "16:15",
+    "url": "https://bpl.bibliocommons.com/events/6b214b856c2ff6003a153072",
+    "audience": "Children",
+    "id": "boston-public-library-105",
     "library": "Boston Public Library"
   },
   {
@@ -4216,7 +4105,18 @@
     "endTime": "10:30",
     "url": "https://bpl.bibliocommons.com/events/6b2021b1bc2a230033572175",
     "audience": "Children",
-    "id": "boston-public-library-115",
+    "id": "boston-public-library-106",
+    "library": "Boston Public Library"
+  },
+  {
+    "title": "Tween Video Games (Ages 8-12)",
+    "description": "[Central Library in Copley Square] Join us for Nintendo Switch gaming for tweens! All experience levels are welcome. Ages 8-12 Accessibility Notice: We strive to make our events accessible. To request a disability accommodation and/or language services, please contact the Children's Room at mlevine@bpl.org or call (617) 859-2476. Please allow at least two weeks to arrange accommodation. Programming at the Boston Public Library is funded through private support. To learn more about supporting the library, please visit the Boston Public Library Fund's website: bplfund.org.",
+    "date": "2027-01-09",
+    "startTime": "15:30",
+    "endTime": "16:15",
+    "url": "https://bpl.bibliocommons.com/events/6b214d48c3c08a00336c2c6b",
+    "audience": "Children",
+    "id": "boston-public-library-107",
     "library": "Boston Public Library"
   },
   {
@@ -4227,7 +4127,7 @@
     "endTime": "15:30",
     "url": "https://bpl.bibliocommons.com/events/6af6089704009d003388088f",
     "audience": "Adults",
-    "id": "boston-public-library-116",
+    "id": "boston-public-library-108",
     "library": "Boston Public Library"
   },
   {
@@ -4238,7 +4138,7 @@
     "endTime": "16:00",
     "url": "https://bpl.bibliocommons.com/events/6b20219d12cb5700450ea1e7",
     "audience": "Children",
-    "id": "boston-public-library-117",
+    "id": "boston-public-library-109",
     "library": "Boston Public Library"
   },
   {
@@ -4249,7 +4149,7 @@
     "endTime": "11:30",
     "url": "https://bpl.bibliocommons.com/events/6b2021a4821b6e002c125e40",
     "audience": "Children",
-    "id": "boston-public-library-118",
+    "id": "boston-public-library-110",
     "library": "Boston Public Library"
   },
   {
@@ -4260,7 +4160,7 @@
     "endTime": "14:00",
     "url": "https://bpl.bibliocommons.com/events/6b1c08b7c3c08a00336b4376",
     "audience": "Adults",
-    "id": "boston-public-library-119",
+    "id": "boston-public-library-111",
     "library": "Boston Public Library"
   },
   {
@@ -4271,7 +4171,7 @@
     "endTime": "15:30",
     "url": "https://bpl.bibliocommons.com/events/6b132911821b6e002c10018c",
     "audience": "Adults",
-    "id": "boston-public-library-120",
+    "id": "boston-public-library-112",
     "library": "Boston Public Library"
   },
   {
@@ -4282,7 +4182,7 @@
     "endTime": "18:00",
     "url": "https://bpl.bibliocommons.com/events/6a958f662dac6e003722eeb0",
     "audience": "Children",
-    "id": "boston-public-library-121",
+    "id": "boston-public-library-113",
     "library": "Boston Public Library"
   },
   {
@@ -4293,7 +4193,7 @@
     "endTime": "17:30",
     "url": "https://bpl.bibliocommons.com/events/6afdcd066d7b4d002c67bbd0",
     "audience": "Adults",
-    "id": "boston-public-library-122",
+    "id": "boston-public-library-114",
     "library": "Boston Public Library"
   },
   {
@@ -4304,7 +4204,7 @@
     "endTime": "16:45",
     "url": "https://bpl.bibliocommons.com/events/6b2021d1a2cc91003a56618b",
     "audience": "Children",
-    "id": "boston-public-library-123",
+    "id": "boston-public-library-115",
     "library": "Boston Public Library"
   },
   {
@@ -4315,7 +4215,7 @@
     "endTime": "11:00",
     "url": "https://bpl.bibliocommons.com/events/6b203ccea2cc91003a566b70",
     "audience": "Children",
-    "id": "boston-public-library-124",
+    "id": "boston-public-library-116",
     "library": "Boston Public Library"
   },
   {
@@ -4326,7 +4226,7 @@
     "endTime": "17:30",
     "url": "https://bpl.bibliocommons.com/events/6afdcc7215292a005cfc6496",
     "audience": "Teens",
-    "id": "boston-public-library-125",
+    "id": "boston-public-library-117",
     "library": "Boston Public Library"
   },
   {
@@ -4337,7 +4237,7 @@
     "endTime": "18:00",
     "url": "https://bpl.bibliocommons.com/events/6a958f662dac6e003722eeb1",
     "audience": "Children",
-    "id": "boston-public-library-126",
+    "id": "boston-public-library-118",
     "library": "Boston Public Library"
   },
   {
@@ -4348,7 +4248,7 @@
     "endTime": "16:45",
     "url": "https://bpl.bibliocommons.com/events/6b203cdda2cc91003a566b7f",
     "audience": "Children",
-    "id": "boston-public-library-127",
+    "id": "boston-public-library-119",
     "library": "Boston Public Library"
   },
   {
@@ -4359,7 +4259,7 @@
     "endTime": "11:00",
     "url": "https://bpl.bibliocommons.com/events/6b203cbb12cb5700450eab43",
     "audience": "Children",
-    "id": "boston-public-library-128",
+    "id": "boston-public-library-120",
     "library": "Boston Public Library"
   },
   {
@@ -4370,7 +4270,7 @@
     "endTime": "16:00",
     "url": "https://bpl.bibliocommons.com/events/6b1ab567c3c08a00336af8e0",
     "audience": "Adults",
-    "id": "boston-public-library-129",
+    "id": "boston-public-library-121",
     "library": "Boston Public Library"
   },
   {
@@ -4381,7 +4281,7 @@
     "endTime": "18:00",
     "url": "https://bpl.bibliocommons.com/events/6afb588332ce6d08d54b344a",
     "audience": "Teens",
-    "id": "boston-public-library-130",
+    "id": "boston-public-library-122",
     "library": "Boston Public Library"
   },
   {
@@ -4392,7 +4292,7 @@
     "endTime": "16:00",
     "url": "https://bpl.bibliocommons.com/events/6b203cd3a2cc91003a566b79",
     "audience": "Children",
-    "id": "boston-public-library-131",
+    "id": "boston-public-library-123",
     "library": "Boston Public Library"
   },
   {
@@ -4403,7 +4303,7 @@
     "endTime": "11:00",
     "url": "https://bpl.bibliocommons.com/events/6b203ce6bc2a230033572e8f",
     "audience": "Children",
-    "id": "boston-public-library-132",
+    "id": "boston-public-library-124",
     "library": "Boston Public Library"
   },
   {
@@ -4414,7 +4314,7 @@
     "endTime": "16:30",
     "url": "https://bpl.bibliocommons.com/events/6b12ce51821b6e002c0fe37a",
     "audience": "Adults",
-    "id": "boston-public-library-133",
+    "id": "boston-public-library-125",
     "library": "Boston Public Library"
   },
   {
@@ -4425,7 +4325,7 @@
     "endTime": "16:15",
     "url": "https://bpl.bibliocommons.com/events/6b203d2abc2a230033572ede",
     "audience": "Children",
-    "id": "boston-public-library-134",
+    "id": "boston-public-library-126",
     "library": "Boston Public Library"
   },
   {
@@ -4436,7 +4336,7 @@
     "endTime": "18:00",
     "url": "https://bpl.bibliocommons.com/events/6a958f662dac6e003722eeb2",
     "audience": "Children",
-    "id": "boston-public-library-135",
+    "id": "boston-public-library-127",
     "library": "Boston Public Library"
   },
   {
@@ -4447,7 +4347,7 @@
     "endTime": "11:15",
     "url": "https://bpl.bibliocommons.com/events/6b203cafbc2a230033572e83",
     "audience": "Children",
-    "id": "boston-public-library-136",
+    "id": "boston-public-library-128",
     "library": "Boston Public Library"
   },
   {
@@ -4458,7 +4358,18 @@
     "endTime": "17:00",
     "url": "https://bpl.bibliocommons.com/events/6afdcc94e14c170074ff60ad",
     "audience": "Teens",
-    "id": "boston-public-library-137",
+    "id": "boston-public-library-129",
+    "library": "Boston Public Library"
+  },
+  {
+    "title": "LEGO Club (Ages 3-12)",
+    "description": "[Central Library in Copley Square] Build, play, and stretch your creativity with LEGO and DUPLO blocks! Ages 3-12. Accessibility Notice: We strive to make our events accessible. To request a disability accommodation and/or language services, please contact the Children's Room at mlevine@bpl.org or call (617) 859-2476. Please allow at least two weeks to arrange accommodation..Programming at the Boston Public Library is funded through private support. To learn more about supporting the library, please visit the Boston Public Library Fund's website: bplfund.org.",
+    "date": "2027-01-15",
+    "startTime": "15:30",
+    "endTime": "16:15",
+    "url": "https://bpl.bibliocommons.com/events/6b214b856c2ff6003a153073",
+    "audience": "Children",
+    "id": "boston-public-library-130",
     "library": "Boston Public Library"
   },
   {
@@ -4469,7 +4380,7 @@
     "endTime": "10:30",
     "url": "https://bpl.bibliocommons.com/events/6b2021b1bc2a230033572176",
     "audience": "Children",
-    "id": "boston-public-library-138",
+    "id": "boston-public-library-131",
     "library": "Boston Public Library"
   },
   {
@@ -4480,7 +4391,18 @@
     "endTime": "15:00",
     "url": "https://bpl.bibliocommons.com/events/6b102935c3c08a003368ef0d",
     "audience": "Teens",
-    "id": "boston-public-library-139",
+    "id": "boston-public-library-132",
+    "library": "Boston Public Library"
+  },
+  {
+    "title": "Copley Book Talkers: A Book Conversation Group",
+    "description": "[Central Library in Copley Square] Do you want to find your next favorite book? Have you just finished a new favorite that you want to share with friends? Join us on the third Saturday of every month to talk all things book! REGISTRATION: Please fill out this form to subscribe to the email list at least one week prior to the discussion date. If you have any questions, please email Erika at eknox@bpl.org. Accessibility Notice: We strive to make our events accessible. To request a disability accommodation and/or language services, please contact the department listed in the upper right \"contact info\" field. Please allow at least two weeks to arrange accommodation.",
+    "date": "2027-01-16",
+    "startTime": "14:30",
+    "endTime": "15:30",
+    "url": "https://bpl.bibliocommons.com/events/6b21bf716c2ff6003a154f44",
+    "audience": "Adults",
+    "id": "boston-public-library-133",
     "library": "Boston Public Library"
   },
   {
@@ -4491,7 +4413,7 @@
     "endTime": "16:00",
     "url": "https://bpl.bibliocommons.com/events/6b20219d12cb5700450ea1e8",
     "audience": "Children",
-    "id": "boston-public-library-140",
+    "id": "boston-public-library-134",
     "library": "Boston Public Library"
   },
   {
@@ -4502,7 +4424,7 @@
     "endTime": "11:00",
     "url": "https://bpl.bibliocommons.com/events/6b203ccea2cc91003a566b71",
     "audience": "Children",
-    "id": "boston-public-library-141",
+    "id": "boston-public-library-135",
     "library": "Boston Public Library"
   },
   {
@@ -4513,7 +4435,7 @@
     "endTime": "17:30",
     "url": "https://bpl.bibliocommons.com/events/6afdcc76f018c3003344721a",
     "audience": "Teens",
-    "id": "boston-public-library-142",
+    "id": "boston-public-library-136",
     "library": "Boston Public Library"
   },
   {
@@ -4524,7 +4446,7 @@
     "endTime": "18:00",
     "url": "https://bpl.bibliocommons.com/events/6a958f662dac6e003722eeb3",
     "audience": "Children",
-    "id": "boston-public-library-143",
+    "id": "boston-public-library-137",
     "library": "Boston Public Library"
   },
   {
@@ -4535,7 +4457,7 @@
     "endTime": "16:45",
     "url": "https://bpl.bibliocommons.com/events/6b203cdda2cc91003a566b80",
     "audience": "Children",
-    "id": "boston-public-library-144",
+    "id": "boston-public-library-138",
     "library": "Boston Public Library"
   },
   {
@@ -4546,7 +4468,7 @@
     "endTime": "11:00",
     "url": "https://bpl.bibliocommons.com/events/6b203cbb12cb5700450eab44",
     "audience": "Children",
-    "id": "boston-public-library-145",
+    "id": "boston-public-library-139",
     "library": "Boston Public Library"
   },
   {
@@ -4557,7 +4479,7 @@
     "endTime": "15:30",
     "url": "https://bpl.bibliocommons.com/events/6adb7f4e377296003a4e1462",
     "audience": "Adults",
-    "id": "boston-public-library-146",
+    "id": "boston-public-library-140",
     "library": "Boston Public Library"
   },
   {
@@ -4568,7 +4490,7 @@
     "endTime": "18:00",
     "url": "https://bpl.bibliocommons.com/events/6afdcc5ebe8bbf00683be7db",
     "audience": "Teens",
-    "id": "boston-public-library-147",
+    "id": "boston-public-library-141",
     "library": "Boston Public Library"
   },
   {
@@ -4579,7 +4501,7 @@
     "endTime": "16:00",
     "url": "https://bpl.bibliocommons.com/events/6b203cd3a2cc91003a566b7a",
     "audience": "Children",
-    "id": "boston-public-library-148",
+    "id": "boston-public-library-142",
     "library": "Boston Public Library"
   },
   {
@@ -4590,7 +4512,7 @@
     "endTime": "18:00",
     "url": "https://bpl.bibliocommons.com/events/6a958f662dac6e003722eeb4",
     "audience": "Children",
-    "id": "boston-public-library-149",
+    "id": "boston-public-library-143",
     "library": "Boston Public Library"
   },
   {
@@ -4601,7 +4523,7 @@
     "endTime": "11:00",
     "url": "https://bpl.bibliocommons.com/events/6b203ce6bc2a230033572e90",
     "audience": "Children",
-    "id": "boston-public-library-150",
+    "id": "boston-public-library-144",
     "library": "Boston Public Library"
   },
   {
@@ -4612,7 +4534,7 @@
     "endTime": "16:00",
     "url": "https://bpl.bibliocommons.com/events/6afcaadfd7e98e002c5375d4",
     "audience": "Teens",
-    "id": "boston-public-library-151",
+    "id": "boston-public-library-145",
     "library": "Boston Public Library"
   },
   {
@@ -4623,7 +4545,7 @@
     "endTime": "16:30",
     "url": "https://bpl.bibliocommons.com/events/6b04a7bc6aae8314dada6692",
     "audience": "Adults",
-    "id": "boston-public-library-152",
+    "id": "boston-public-library-146",
     "library": "Boston Public Library"
   },
   {
@@ -4634,7 +4556,7 @@
     "endTime": "16:15",
     "url": "https://bpl.bibliocommons.com/events/6b203d2abc2a230033572edf",
     "audience": "Children",
-    "id": "boston-public-library-153",
+    "id": "boston-public-library-147",
     "library": "Boston Public Library"
   },
   {
@@ -4645,7 +4567,7 @@
     "endTime": "18:00",
     "url": "https://bpl.bibliocommons.com/events/6a958f662dac6e003722eeb5",
     "audience": "Children",
-    "id": "boston-public-library-154",
+    "id": "boston-public-library-148",
     "library": "Boston Public Library"
   },
   {
@@ -4656,7 +4578,7 @@
     "endTime": "17:00",
     "url": "https://bpl.bibliocommons.com/events/6afca8ab4896360041d217a5",
     "audience": "Teens",
-    "id": "boston-public-library-155",
+    "id": "boston-public-library-149",
     "library": "Boston Public Library"
   },
   {
@@ -4667,7 +4589,18 @@
     "endTime": "11:15",
     "url": "https://bpl.bibliocommons.com/events/6b203cafbc2a230033572e84",
     "audience": "Children",
-    "id": "boston-public-library-156",
+    "id": "boston-public-library-150",
+    "library": "Boston Public Library"
+  },
+  {
+    "title": "LEGO Club (Ages 3-12)",
+    "description": "[Central Library in Copley Square] Build, play, and stretch your creativity with LEGO and DUPLO blocks! Ages 3-12. Accessibility Notice: We strive to make our events accessible. To request a disability accommodation and/or language services, please contact the Children's Room at mlevine@bpl.org or call (617) 859-2476. Please allow at least two weeks to arrange accommodation..Programming at the Boston Public Library is funded through private support. To learn more about supporting the library, please visit the Boston Public Library Fund's website: bplfund.org.",
+    "date": "2027-01-22",
+    "startTime": "15:30",
+    "endTime": "16:15",
+    "url": "https://bpl.bibliocommons.com/events/6b214b856c2ff6003a153074",
+    "audience": "Children",
+    "id": "boston-public-library-151",
     "library": "Boston Public Library"
   },
   {
@@ -4678,7 +4611,7 @@
     "endTime": "10:30",
     "url": "https://bpl.bibliocommons.com/events/6b2021b1bc2a230033572177",
     "audience": "Children",
-    "id": "boston-public-library-157",
+    "id": "boston-public-library-152",
     "library": "Boston Public Library"
   },
   {
@@ -4689,7 +4622,7 @@
     "endTime": "15:00",
     "url": "https://bpl.bibliocommons.com/events/6b102935c3c08a003368ef0e",
     "audience": "Teens",
-    "id": "boston-public-library-158",
+    "id": "boston-public-library-153",
     "library": "Boston Public Library"
   },
   {
@@ -4700,7 +4633,18 @@
     "endTime": "16:00",
     "url": "https://bpl.bibliocommons.com/events/6b13061512cb5700450c3931",
     "audience": "Adults",
-    "id": "boston-public-library-159",
+    "id": "boston-public-library-154",
+    "library": "Boston Public Library"
+  },
+  {
+    "title": "Book Making Workshop with Hanna Rashidi (Ages 6-12)",
+    "description": "[Central Library in Copley Square] Learn to make your own books from artist and instructor Hanna Rashidi! Ages 6-12. Accessibility Notice: We strive to make our events accessible. To request a disability accommodation and/or language services, please contact the Children's Room at mlevine@bpl.org or call (617) 859-2476. Please allow at least two weeks to arrange accommodation. Programming at the Boston Public Library is funded through private support. To learn more about supporting the library, please visit the Boston Public Library Fund's website, bplfund.org.",
+    "date": "2027-01-23",
+    "startTime": "15:30",
+    "endTime": "16:15",
+    "url": "https://bpl.bibliocommons.com/events/6b214c5e7e8dd0230b8fd188",
+    "audience": "Children",
+    "id": "boston-public-library-155",
     "library": "Boston Public Library"
   },
   {
@@ -4711,7 +4655,7 @@
     "endTime": "16:00",
     "url": "https://bpl.bibliocommons.com/events/6b20219d12cb5700450ea1e9",
     "audience": "Children",
-    "id": "boston-public-library-160",
+    "id": "boston-public-library-156",
     "library": "Boston Public Library"
   },
   {
@@ -4722,7 +4666,7 @@
     "endTime": "11:30",
     "url": "https://bpl.bibliocommons.com/events/6b2021a4821b6e002c125e41",
     "audience": "Children",
-    "id": "boston-public-library-161",
+    "id": "boston-public-library-157",
     "library": "Boston Public Library"
   },
   {
@@ -4733,7 +4677,7 @@
     "endTime": "18:00",
     "url": "https://bpl.bibliocommons.com/events/6afca8044896360041d2172f",
     "audience": "Teens",
-    "id": "boston-public-library-162",
+    "id": "boston-public-library-158",
     "library": "Boston Public Library"
   },
   {
@@ -4744,7 +4688,7 @@
     "endTime": "18:00",
     "url": "https://bpl.bibliocommons.com/events/6a958f662dac6e003722eeb6",
     "audience": "Children",
-    "id": "boston-public-library-163",
+    "id": "boston-public-library-159",
     "library": "Boston Public Library"
   },
   {
@@ -4755,7 +4699,18 @@
     "endTime": "17:30",
     "url": "https://bpl.bibliocommons.com/events/6afdcd066d7b4d002c67bbd1",
     "audience": "Adults",
-    "id": "boston-public-library-164",
+    "id": "boston-public-library-160",
+    "library": "Boston Public Library"
+  },
+  {
+    "title": "STEAM Team with Harvard Women in Chemistry (Ages 6-12)",
+    "description": "[Central Library in Copley Square] We want you to join the team! Science, Technology, Engineering, Art, and Math: each week we'll tackle a different STEAM principle with hands-on activities for kids ages 6-12. Once a month, we will be joined by the Harvard Women in Chemistry for a fun project! Accessibility Notice: We strive to make our events accessible. To request a disability accommodation and/or language services, please contact the Children's Room at mlevine@bpl.org or call (617) 859-2476. Please allow at least two weeks to arrange accommodation. Programming at the Boston Public Library is funded through private support. To learn more about supporting the Library, please visit the Boston Public Library Fund's website: bplfund.org.",
+    "date": "2027-01-25",
+    "startTime": "16:00",
+    "endTime": "16:45",
+    "url": "https://bpl.bibliocommons.com/events/6b214cdc7e8dd0230b8fd1a4",
+    "audience": "Children",
+    "id": "boston-public-library-161",
     "library": "Boston Public Library"
   },
   {
@@ -4766,7 +4721,7 @@
     "endTime": "11:00",
     "url": "https://bpl.bibliocommons.com/events/6b203ccea2cc91003a566b72",
     "audience": "Children",
-    "id": "boston-public-library-165",
+    "id": "boston-public-library-162",
     "library": "Boston Public Library"
   },
   {
@@ -4777,7 +4732,7 @@
     "endTime": "15:30",
     "url": "https://bpl.bibliocommons.com/events/6a85e4c8bf1aec09082bb467",
     "audience": "Children",
-    "id": "boston-public-library-166",
+    "id": "boston-public-library-163",
     "library": "Boston Public Library"
   },
   {
@@ -4788,7 +4743,7 @@
     "endTime": "17:30",
     "url": "https://bpl.bibliocommons.com/events/6afdcc6ce14c170074ff6076",
     "audience": "Teens",
-    "id": "boston-public-library-167",
+    "id": "boston-public-library-164",
     "library": "Boston Public Library"
   },
   {
@@ -4799,7 +4754,7 @@
     "endTime": "18:00",
     "url": "https://bpl.bibliocommons.com/events/6a958f662dac6e003722eeb7",
     "audience": "Children",
-    "id": "boston-public-library-168",
+    "id": "boston-public-library-165",
     "library": "Boston Public Library"
   },
   {
@@ -4810,7 +4765,7 @@
     "endTime": "16:45",
     "url": "https://bpl.bibliocommons.com/events/6b203cdda2cc91003a566b81",
     "audience": "Children",
-    "id": "boston-public-library-169",
+    "id": "boston-public-library-166",
     "library": "Boston Public Library"
   },
   {
@@ -4821,7 +4776,7 @@
     "endTime": "19:00",
     "url": "https://bpl.bibliocommons.com/events/6b19c128a2cc91003a554dc4",
     "audience": "Adults",
-    "id": "boston-public-library-170",
+    "id": "boston-public-library-167",
     "library": "Boston Public Library"
   },
   {
@@ -4832,7 +4787,7 @@
     "endTime": "19:30",
     "url": "https://bpl.bibliocommons.com/events/6b07513c3cb5e2009c1c91e9",
     "audience": "Adults",
-    "id": "boston-public-library-171",
+    "id": "boston-public-library-168",
     "library": "Boston Public Library"
   },
   {
@@ -4843,7 +4798,7 @@
     "endTime": "11:00",
     "url": "https://bpl.bibliocommons.com/events/6b203cbb12cb5700450eab45",
     "audience": "Children",
-    "id": "boston-public-library-172",
+    "id": "boston-public-library-169",
     "library": "Boston Public Library"
   },
   {
@@ -4854,7 +4809,7 @@
     "endTime": "16:00",
     "url": "https://bpl.bibliocommons.com/events/6b203cd3a2cc91003a566b7b",
     "audience": "Children",
-    "id": "boston-public-library-173",
+    "id": "boston-public-library-170",
     "library": "Boston Public Library"
   },
   {
@@ -4865,7 +4820,7 @@
     "endTime": "18:00",
     "url": "https://bpl.bibliocommons.com/events/6a958f662dac6e003722eeb8",
     "audience": "Children",
-    "id": "boston-public-library-174",
+    "id": "boston-public-library-171",
     "library": "Boston Public Library"
   },
   {
@@ -4876,7 +4831,7 @@
     "endTime": "19:30",
     "url": "https://bpl.bibliocommons.com/events/6a762f400d65ac360045220c",
     "audience": "Adults",
-    "id": "boston-public-library-175",
+    "id": "boston-public-library-172",
     "library": "Boston Public Library"
   },
   {
@@ -4887,7 +4842,7 @@
     "endTime": "11:00",
     "url": "https://bpl.bibliocommons.com/events/6b203ce6bc2a230033572e91",
     "audience": "Children",
-    "id": "boston-public-library-176",
+    "id": "boston-public-library-173",
     "library": "Boston Public Library"
   },
   {
@@ -4898,7 +4853,7 @@
     "endTime": "16:15",
     "url": "https://bpl.bibliocommons.com/events/6b203d2abc2a230033572ee0",
     "audience": "Children",
-    "id": "boston-public-library-177",
+    "id": "boston-public-library-174",
     "library": "Boston Public Library"
   },
   {
@@ -4909,7 +4864,7 @@
     "endTime": "18:00",
     "url": "https://bpl.bibliocommons.com/events/6a958f662dac6e003722eeb9",
     "audience": "Children",
-    "id": "boston-public-library-178",
+    "id": "boston-public-library-175",
     "library": "Boston Public Library"
   },
   {
@@ -4920,7 +4875,7 @@
     "endTime": "16:00",
     "url": "https://bpl.bibliocommons.com/events/6b200330bc2a230033571a23",
     "audience": "Adults",
-    "id": "boston-public-library-179",
+    "id": "boston-public-library-176",
     "library": "Boston Public Library"
   },
   {
@@ -4931,7 +4886,7 @@
     "endTime": "11:15",
     "url": "https://bpl.bibliocommons.com/events/6b203cafbc2a230033572e85",
     "audience": "Children",
-    "id": "boston-public-library-180",
+    "id": "boston-public-library-177",
     "library": "Boston Public Library"
   },
   {
@@ -4942,7 +4897,18 @@
     "endTime": "17:00",
     "url": "https://bpl.bibliocommons.com/events/6afdcba56d7b4d002c67bb98",
     "audience": "Teens",
-    "id": "boston-public-library-181",
+    "id": "boston-public-library-178",
+    "library": "Boston Public Library"
+  },
+  {
+    "title": "LEGO Club (Ages 3-12)",
+    "description": "[Central Library in Copley Square] Build, play, and stretch your creativity with LEGO and DUPLO blocks! Ages 3-12. Accessibility Notice: We strive to make our events accessible. To request a disability accommodation and/or language services, please contact the Children's Room at mlevine@bpl.org or call (617) 859-2476. Please allow at least two weeks to arrange accommodation..Programming at the Boston Public Library is funded through private support. To learn more about supporting the library, please visit the Boston Public Library Fund's website: bplfund.org.",
+    "date": "2027-01-29",
+    "startTime": "15:30",
+    "endTime": "16:15",
+    "url": "https://bpl.bibliocommons.com/events/6b214b856c2ff6003a153075",
+    "audience": "Children",
+    "id": "boston-public-library-179",
     "library": "Boston Public Library"
   },
   {
@@ -4953,7 +4919,7 @@
     "endTime": "10:30",
     "url": "https://bpl.bibliocommons.com/events/6b2021b1bc2a230033572178",
     "audience": "Children",
-    "id": "boston-public-library-182",
+    "id": "boston-public-library-180",
     "library": "Boston Public Library"
   },
   {
@@ -4964,7 +4930,18 @@
     "endTime": "15:00",
     "url": "https://bpl.bibliocommons.com/events/6b102935c3c08a003368ef0f",
     "audience": "Teens",
-    "id": "boston-public-library-183",
+    "id": "boston-public-library-181",
+    "library": "Boston Public Library"
+  },
+  {
+    "title": "Science Exploration with MIT (Ages 6-12)",
+    "description": "[Central Library in Copley Square] Explore science with the MIT Department of Civil and Environmental Engineering! We'll tackle different science questions each month with hands-on learning and demonstrations. Each month we'll introduce a new topic, talk about your questions, and play some games to explore more! Ages 6-12. Accessibility Notice: We strive to make our events accessible. To request a disability accommodation and/or language services, please contact the Children's Room at mlevine@bpl.org or call (617) 859-2476. Please allow at least two weeks to arrange accommodation.Programming at the Boston Public Library is funded through private support. To learn more about supporting the library, please visit the Boston Public Library Fund's website: bplfund.org.",
+    "date": "2027-01-30",
+    "startTime": "15:30",
+    "endTime": "16:15",
+    "url": "https://bpl.bibliocommons.com/events/6b214b7c7e8dd0230b8fd166",
+    "audience": "Children",
+    "id": "boston-public-library-182",
     "library": "Boston Public Library"
   },
   {
@@ -4975,7 +4952,7 @@
     "endTime": "16:00",
     "url": "https://bpl.bibliocommons.com/events/6b20219d12cb5700450ea1ea",
     "audience": "Children",
-    "id": "boston-public-library-184",
+    "id": "boston-public-library-183",
     "library": "Boston Public Library"
   },
   {
@@ -4986,7 +4963,7 @@
     "endTime": "18:00",
     "url": "https://bpl.bibliocommons.com/events/6a958f662dac6e003722eeba",
     "audience": "Children",
-    "id": "boston-public-library-185",
+    "id": "boston-public-library-184",
     "library": "Boston Public Library"
   },
   {
@@ -4997,7 +4974,7 @@
     "endTime": "17:30",
     "url": "https://bpl.bibliocommons.com/events/6afdcd066d7b4d002c67bbd2",
     "audience": "Adults",
-    "id": "boston-public-library-186",
+    "id": "boston-public-library-185",
     "library": "Boston Public Library"
   },
   {
@@ -5008,7 +4985,7 @@
     "endTime": "18:00",
     "url": "https://bpl.bibliocommons.com/events/6a958f662dac6e003722eebb",
     "audience": "Children",
-    "id": "boston-public-library-187",
+    "id": "boston-public-library-186",
     "library": "Boston Public Library"
   },
   {
@@ -5019,7 +4996,7 @@
     "endTime": "16:30",
     "url": "https://bpl.bibliocommons.com/events/6aa2c28ff9ed2e00384f894e",
     "audience": "Children",
-    "id": "boston-public-library-188",
+    "id": "boston-public-library-187",
     "library": "Boston Public Library"
   },
   {
@@ -5030,7 +5007,7 @@
     "endTime": "18:00",
     "url": "https://bpl.bibliocommons.com/events/6a958f662dac6e003722eebc",
     "audience": "Children",
-    "id": "boston-public-library-189",
+    "id": "boston-public-library-188",
     "library": "Boston Public Library"
   },
   {
@@ -5041,7 +5018,7 @@
     "endTime": "19:00",
     "url": "https://bpl.bibliocommons.com/events/6b12cefda2cc91003a53f2c2",
     "audience": "Adults",
-    "id": "boston-public-library-190",
+    "id": "boston-public-library-189",
     "library": "Boston Public Library"
   },
   {
@@ -5052,7 +5029,7 @@
     "endTime": "17:00",
     "url": "https://bpl.bibliocommons.com/events/6b1b0484d1d542002ccce4ee",
     "audience": "Teens",
-    "id": "boston-public-library-191",
+    "id": "boston-public-library-190",
     "library": "Boston Public Library"
   },
   {
@@ -5063,7 +5040,7 @@
     "endTime": "16:00",
     "url": "https://bpl.bibliocommons.com/events/6b1963446e1bc52210985cbf",
     "audience": "Children",
-    "id": "boston-public-library-192",
+    "id": "boston-public-library-191",
     "library": "Boston Public Library"
   },
   {
@@ -5074,7 +5051,7 @@
     "endTime": "14:00",
     "url": "https://bpl.bibliocommons.com/events/6b1c08bc7e8dd0230b8eec70",
     "audience": "Adults",
-    "id": "boston-public-library-193",
+    "id": "boston-public-library-192",
     "library": "Boston Public Library"
   },
   {
@@ -5085,7 +5062,7 @@
     "endTime": "18:00",
     "url": "https://bpl.bibliocommons.com/events/6a958f662dac6e003722eebd",
     "audience": "Children",
-    "id": "boston-public-library-194",
+    "id": "boston-public-library-193",
     "library": "Boston Public Library"
   },
   {
@@ -5096,7 +5073,7 @@
     "endTime": "17:30",
     "url": "https://bpl.bibliocommons.com/events/6afdcd066d7b4d002c67bbd3",
     "audience": "Adults",
-    "id": "boston-public-library-195",
+    "id": "boston-public-library-194",
     "library": "Boston Public Library"
   },
   {
@@ -5107,7 +5084,7 @@
     "endTime": "19:30",
     "url": "https://bpl.bibliocommons.com/events/6b13291aa2cc91003a54126b",
     "audience": "Adults",
-    "id": "boston-public-library-196",
+    "id": "boston-public-library-195",
     "library": "Boston Public Library"
   },
   {
@@ -5118,7 +5095,7 @@
     "endTime": "18:00",
     "url": "https://bpl.bibliocommons.com/events/6a958f662dac6e003722eebe",
     "audience": "Children",
-    "id": "boston-public-library-197",
+    "id": "boston-public-library-196",
     "library": "Boston Public Library"
   },
   {
@@ -5129,7 +5106,7 @@
     "endTime": "16:00",
     "url": "https://bpl.bibliocommons.com/events/6b1ab567c3c08a00336af8e1",
     "audience": "Adults",
-    "id": "boston-public-library-198",
+    "id": "boston-public-library-197",
     "library": "Boston Public Library"
   },
   {
@@ -5140,7 +5117,7 @@
     "endTime": "18:00",
     "url": "https://bpl.bibliocommons.com/events/6a958f662dac6e003722eebf",
     "audience": "Children",
-    "id": "boston-public-library-199",
+    "id": "boston-public-library-198",
     "library": "Boston Public Library"
   },
   {
@@ -5151,7 +5128,7 @@
     "endTime": "18:00",
     "url": "https://bpl.bibliocommons.com/events/6a958f662dac6e003722eec0",
     "audience": "Children",
-    "id": "boston-public-library-200",
+    "id": "boston-public-library-199",
     "library": "Boston Public Library"
   },
   {
@@ -5162,7 +5139,7 @@
     "endTime": "17:00",
     "url": "https://bpl.bibliocommons.com/events/6b1b134f7e8dd0230b8ec734",
     "audience": "Teens",
-    "id": "boston-public-library-201",
+    "id": "boston-public-library-200",
     "library": "Boston Public Library"
   },
   {
@@ -5173,7 +5150,7 @@
     "endTime": "15:30",
     "url": "https://bpl.bibliocommons.com/events/6b196450821b6e002c111947",
     "audience": "Adults",
-    "id": "boston-public-library-202",
+    "id": "boston-public-library-201",
     "library": "Boston Public Library"
   },
   {
@@ -5184,7 +5161,7 @@
     "endTime": "15:30",
     "url": "https://bpl.bibliocommons.com/events/6b04537832ce6d08d54cf28c",
     "audience": "Teens",
-    "id": "boston-public-library-203",
+    "id": "boston-public-library-202",
     "library": "Boston Public Library"
   },
   {
@@ -5195,7 +5172,7 @@
     "endTime": "15:30",
     "url": "https://bpl.bibliocommons.com/events/6b0453a3d164f314d93daacb",
     "audience": "Teens",
-    "id": "boston-public-library-204",
+    "id": "boston-public-library-203",
     "library": "Boston Public Library"
   },
   {
@@ -5206,7 +5183,7 @@
     "endTime": "19:30",
     "url": "https://bpl.bibliocommons.com/events/6a762dd9cca66c2f00a8f280",
     "audience": "Adults",
-    "id": "boston-public-library-205",
+    "id": "boston-public-library-204",
     "library": "Boston Public Library"
   },
   {
@@ -5217,7 +5194,7 @@
     "endTime": "15:30",
     "url": "https://bpl.bibliocommons.com/events/6b04534fd164f314d93daaab",
     "audience": "Teens",
-    "id": "boston-public-library-206",
+    "id": "boston-public-library-205",
     "library": "Boston Public Library"
   },
   {
@@ -5228,7 +5205,7 @@
     "endTime": "16:30",
     "url": "https://bpl.bibliocommons.com/events/6b04a7bc6aae8314dada6693",
     "audience": "Adults",
-    "id": "boston-public-library-207",
+    "id": "boston-public-library-206",
     "library": "Boston Public Library"
   },
   {
@@ -5239,7 +5216,7 @@
     "endTime": "18:00",
     "url": "https://bpl.bibliocommons.com/events/6a958f662dac6e003722eec1",
     "audience": "Children",
-    "id": "boston-public-library-208",
+    "id": "boston-public-library-207",
     "library": "Boston Public Library"
   },
   {
@@ -5250,7 +5227,7 @@
     "endTime": "17:30",
     "url": "https://bpl.bibliocommons.com/events/6afdcd066d7b4d002c67bbd4",
     "audience": "Adults",
-    "id": "boston-public-library-209",
+    "id": "boston-public-library-208",
     "library": "Boston Public Library"
   },
   {
@@ -5261,7 +5238,7 @@
     "endTime": "18:00",
     "url": "https://bpl.bibliocommons.com/events/6a958f662dac6e003722eec2",
     "audience": "Children",
-    "id": "boston-public-library-210",
+    "id": "boston-public-library-209",
     "library": "Boston Public Library"
   },
   {
@@ -5272,7 +5249,7 @@
     "endTime": "19:00",
     "url": "https://bpl.bibliocommons.com/events/6b19c128a2cc91003a554dc5",
     "audience": "Adults",
-    "id": "boston-public-library-211",
+    "id": "boston-public-library-210",
     "library": "Boston Public Library"
   },
   {
@@ -5283,7 +5260,7 @@
     "endTime": "18:00",
     "url": "https://bpl.bibliocommons.com/events/6a958f662dac6e003722eec3",
     "audience": "Children",
-    "id": "boston-public-library-212",
+    "id": "boston-public-library-211",
     "library": "Boston Public Library"
   },
   {
@@ -5294,7 +5271,7 @@
     "endTime": "18:00",
     "url": "https://bpl.bibliocommons.com/events/6a958f662dac6e003722eec4",
     "audience": "Children",
-    "id": "boston-public-library-213",
+    "id": "boston-public-library-212",
     "library": "Boston Public Library"
   },
   {
@@ -5305,7 +5282,7 @@
     "endTime": "15:00",
     "url": "https://bpl.bibliocommons.com/events/6b1305adbc2a23003354d1f3",
     "audience": "Adults",
-    "id": "boston-public-library-214",
+    "id": "boston-public-library-213",
     "library": "Boston Public Library"
   },
   {
@@ -5316,7 +5293,7 @@
     "endTime": "16:00",
     "url": "https://bpl.bibliocommons.com/events/6b117653a2cc91003a51fad8",
     "audience": "Adults",
-    "id": "boston-public-library-215",
+    "id": "boston-public-library-214",
     "library": "Boston Public Library"
   },
   {
@@ -5327,7 +5304,7 @@
     "endTime": "18:00",
     "url": "https://bpl.bibliocommons.com/events/6a958f662dac6e003722eec5",
     "audience": "Children",
-    "id": "boston-public-library-216",
+    "id": "boston-public-library-215",
     "library": "Boston Public Library"
   },
   {
@@ -5338,7 +5315,7 @@
     "endTime": "17:30",
     "url": "https://bpl.bibliocommons.com/events/6afdcd066d7b4d002c67bbd5",
     "audience": "Adults",
-    "id": "boston-public-library-217",
+    "id": "boston-public-library-216",
     "library": "Boston Public Library"
   },
   {
@@ -5349,7 +5326,7 @@
     "endTime": "18:00",
     "url": "https://bpl.bibliocommons.com/events/6a958f662dac6e003722eec6",
     "audience": "Children",
-    "id": "boston-public-library-218",
+    "id": "boston-public-library-217",
     "library": "Boston Public Library"
   },
   {
@@ -5360,7 +5337,7 @@
     "endTime": "18:00",
     "url": "https://bpl.bibliocommons.com/events/6a958f662dac6e003722eec7",
     "audience": "Children",
-    "id": "boston-public-library-219",
+    "id": "boston-public-library-218",
     "library": "Boston Public Library"
   },
   {
@@ -5371,7 +5348,7 @@
     "endTime": "18:00",
     "url": "https://bpl.bibliocommons.com/events/6a958f662dac6e003722eec8",
     "audience": "Children",
-    "id": "boston-public-library-220",
+    "id": "boston-public-library-219",
     "library": "Boston Public Library"
   },
   {
@@ -5382,7 +5359,7 @@
     "endTime": "14:00",
     "url": "https://bpl.bibliocommons.com/events/6b1c08c06c2ff6003a14493e",
     "audience": "Adults",
-    "id": "boston-public-library-221",
+    "id": "boston-public-library-220",
     "library": "Boston Public Library"
   },
   {
@@ -5393,7 +5370,7 @@
     "endTime": "18:00",
     "url": "https://bpl.bibliocommons.com/events/6a958f662dac6e003722eec9",
     "audience": "Children",
-    "id": "boston-public-library-222",
+    "id": "boston-public-library-221",
     "library": "Boston Public Library"
   },
   {
@@ -5404,7 +5381,7 @@
     "endTime": "18:00",
     "url": "https://bpl.bibliocommons.com/events/6a958f662dac6e003722eeca",
     "audience": "Children",
-    "id": "boston-public-library-223",
+    "id": "boston-public-library-222",
     "library": "Boston Public Library"
   },
   {
@@ -5415,7 +5392,7 @@
     "endTime": "16:00",
     "url": "https://bpl.bibliocommons.com/events/6b1ab567c3c08a00336af8e2",
     "audience": "Adults",
-    "id": "boston-public-library-224",
+    "id": "boston-public-library-223",
     "library": "Boston Public Library"
   },
   {
@@ -5426,7 +5403,7 @@
     "endTime": "18:00",
     "url": "https://bpl.bibliocommons.com/events/6a958f662dac6e003722eecb",
     "audience": "Children",
-    "id": "boston-public-library-225",
+    "id": "boston-public-library-224",
     "library": "Boston Public Library"
   },
   {
@@ -5437,7 +5414,7 @@
     "endTime": "18:00",
     "url": "https://bpl.bibliocommons.com/events/6a958f662dac6e003722eecc",
     "audience": "Children",
-    "id": "boston-public-library-226",
+    "id": "boston-public-library-225",
     "library": "Boston Public Library"
   },
   {
@@ -5448,7 +5425,7 @@
     "endTime": "18:00",
     "url": "https://bpl.bibliocommons.com/events/6a958f662dac6e003722eecd",
     "audience": "Children",
-    "id": "boston-public-library-227",
+    "id": "boston-public-library-226",
     "library": "Boston Public Library"
   },
   {
@@ -5459,7 +5436,7 @@
     "endTime": "17:30",
     "url": "https://bpl.bibliocommons.com/events/6afdcd066d7b4d002c67bbd6",
     "audience": "Adults",
-    "id": "boston-public-library-228",
+    "id": "boston-public-library-227",
     "library": "Boston Public Library"
   },
   {
@@ -5470,7 +5447,7 @@
     "endTime": "10:30",
     "url": "https://bpl.bibliocommons.com/events/69c3d0c9bf48d63c596cb671",
     "audience": "Adults",
-    "id": "boston-public-library-229",
+    "id": "boston-public-library-228",
     "library": "Boston Public Library"
   },
   {
@@ -5481,7 +5458,7 @@
     "endTime": "18:00",
     "url": "https://bpl.bibliocommons.com/events/6a958f662dac6e003722eece",
     "audience": "Children",
-    "id": "boston-public-library-230",
+    "id": "boston-public-library-229",
     "library": "Boston Public Library"
   },
   {
@@ -5492,7 +5469,7 @@
     "endTime": "18:00",
     "url": "https://bpl.bibliocommons.com/events/6a958f662dac6e003722eecf",
     "audience": "Children",
-    "id": "boston-public-library-231",
+    "id": "boston-public-library-230",
     "library": "Boston Public Library"
   },
   {
@@ -5503,7 +5480,7 @@
     "endTime": "16:30",
     "url": "https://bpl.bibliocommons.com/events/6b04a7bc6aae8314dada6694",
     "audience": "Adults",
-    "id": "boston-public-library-232",
+    "id": "boston-public-library-231",
     "library": "Boston Public Library"
   },
   {
@@ -5514,7 +5491,7 @@
     "endTime": "18:00",
     "url": "https://bpl.bibliocommons.com/events/6a958f662dac6e003722eed0",
     "audience": "Children",
-    "id": "boston-public-library-233",
+    "id": "boston-public-library-232",
     "library": "Boston Public Library"
   },
   {
@@ -5525,7 +5502,7 @@
     "endTime": "18:00",
     "url": "https://bpl.bibliocommons.com/events/6a958f662dac6e003722eed1",
     "audience": "Children",
-    "id": "boston-public-library-234",
+    "id": "boston-public-library-233",
     "library": "Boston Public Library"
   },
   {
@@ -5536,7 +5513,7 @@
     "endTime": "17:30",
     "url": "https://bpl.bibliocommons.com/events/6afdcd066d7b4d002c67bbd7",
     "audience": "Adults",
-    "id": "boston-public-library-235",
+    "id": "boston-public-library-234",
     "library": "Boston Public Library"
   },
   {
@@ -5547,7 +5524,7 @@
     "endTime": "18:00",
     "url": "https://bpl.bibliocommons.com/events/6a958f662dac6e003722eed2",
     "audience": "Children",
-    "id": "boston-public-library-236",
+    "id": "boston-public-library-235",
     "library": "Boston Public Library"
   },
   {
@@ -5558,7 +5535,7 @@
     "endTime": "19:00",
     "url": "https://bpl.bibliocommons.com/events/6b19c128a2cc91003a554dc6",
     "audience": "Adults",
-    "id": "boston-public-library-237",
+    "id": "boston-public-library-236",
     "library": "Boston Public Library"
   },
   {
@@ -5569,7 +5546,7 @@
     "endTime": "18:00",
     "url": "https://bpl.bibliocommons.com/events/6a958f662dac6e003722eed3",
     "audience": "Children",
-    "id": "boston-public-library-238",
+    "id": "boston-public-library-237",
     "library": "Boston Public Library"
   },
   {
@@ -5580,7 +5557,7 @@
     "endTime": "19:30",
     "url": "https://bpl.bibliocommons.com/events/6a762dc3c7e02e3d006e9ede",
     "audience": "Adults",
-    "id": "boston-public-library-239",
+    "id": "boston-public-library-238",
     "library": "Boston Public Library"
   },
   {
@@ -5591,7 +5568,7 @@
     "endTime": "18:00",
     "url": "https://bpl.bibliocommons.com/events/6a958f662dac6e003722eed4",
     "audience": "Children",
-    "id": "boston-public-library-240",
+    "id": "boston-public-library-239",
     "library": "Boston Public Library"
   },
   {
@@ -5602,7 +5579,7 @@
     "endTime": "18:00",
     "url": "https://bpl.bibliocommons.com/events/6a958f662dac6e003722eed5",
     "audience": "Children",
-    "id": "boston-public-library-241",
+    "id": "boston-public-library-240",
     "library": "Boston Public Library"
   },
   {
@@ -5613,7 +5590,7 @@
     "endTime": "17:30",
     "url": "https://bpl.bibliocommons.com/events/6afdcd066d7b4d002c67bbd8",
     "audience": "Adults",
-    "id": "boston-public-library-242",
+    "id": "boston-public-library-241",
     "library": "Boston Public Library"
   },
   {
@@ -5624,7 +5601,7 @@
     "endTime": "18:00",
     "url": "https://bpl.bibliocommons.com/events/6a958f662dac6e003722eed6",
     "audience": "Children",
-    "id": "boston-public-library-243",
+    "id": "boston-public-library-242",
     "library": "Boston Public Library"
   },
   {
@@ -5635,7 +5612,7 @@
     "endTime": "18:00",
     "url": "https://bpl.bibliocommons.com/events/6a958f662dac6e003722eed7",
     "audience": "Children",
-    "id": "boston-public-library-244",
+    "id": "boston-public-library-243",
     "library": "Boston Public Library"
   },
   {
@@ -5646,7 +5623,7 @@
     "endTime": "18:00",
     "url": "https://bpl.bibliocommons.com/events/6a958f662dac6e003722eed8",
     "audience": "Children",
-    "id": "boston-public-library-245",
+    "id": "boston-public-library-244",
     "library": "Boston Public Library"
   },
   {
@@ -5657,7 +5634,7 @@
     "endTime": "16:00",
     "url": "https://bpl.bibliocommons.com/events/6b1963c48c670c22398eba59",
     "audience": "Children",
-    "id": "boston-public-library-246",
+    "id": "boston-public-library-245",
     "library": "Boston Public Library"
   },
   {
@@ -5668,7 +5645,7 @@
     "endTime": "18:00",
     "url": "https://bpl.bibliocommons.com/events/6a958f662dac6e003722eed9",
     "audience": "Children",
-    "id": "boston-public-library-247",
+    "id": "boston-public-library-246",
     "library": "Boston Public Library"
   },
   {
@@ -5679,7 +5656,7 @@
     "endTime": "18:00",
     "url": "https://bpl.bibliocommons.com/events/6a958f662dac6e003722eeda",
     "audience": "Children",
-    "id": "boston-public-library-248",
+    "id": "boston-public-library-247",
     "library": "Boston Public Library"
   },
   {
@@ -5690,7 +5667,7 @@
     "endTime": "18:00",
     "url": "https://bpl.bibliocommons.com/events/6a958f662dac6e003722eedb",
     "audience": "Children",
-    "id": "boston-public-library-249",
+    "id": "boston-public-library-248",
     "library": "Boston Public Library"
   },
   {
@@ -5701,7 +5678,7 @@
     "endTime": "18:00",
     "url": "https://bpl.bibliocommons.com/events/6a958f662dac6e003722eedc",
     "audience": "Children",
-    "id": "boston-public-library-250",
+    "id": "boston-public-library-249",
     "library": "Boston Public Library"
   },
   {
@@ -5712,7 +5689,7 @@
     "endTime": "14:00",
     "url": "https://bpl.bibliocommons.com/events/6b1c08cd6c2ff6003a144946",
     "audience": "Adults",
-    "id": "boston-public-library-251",
+    "id": "boston-public-library-250",
     "library": "Boston Public Library"
   },
   {
@@ -5723,7 +5700,7 @@
     "endTime": "18:00",
     "url": "https://bpl.bibliocommons.com/events/6a958f662dac6e003722eedd",
     "audience": "Children",
-    "id": "boston-public-library-252",
+    "id": "boston-public-library-251",
     "library": "Boston Public Library"
   },
   {
@@ -5734,7 +5711,7 @@
     "endTime": "18:00",
     "url": "https://bpl.bibliocommons.com/events/6a958f662dac6e003722eede",
     "audience": "Children",
-    "id": "boston-public-library-253",
+    "id": "boston-public-library-252",
     "library": "Boston Public Library"
   },
   {
@@ -5745,7 +5722,7 @@
     "endTime": "16:00",
     "url": "https://bpl.bibliocommons.com/events/6b1ab567c3c08a00336af8e3",
     "audience": "Adults",
-    "id": "boston-public-library-254",
+    "id": "boston-public-library-253",
     "library": "Boston Public Library"
   },
   {
@@ -5756,7 +5733,7 @@
     "endTime": "18:00",
     "url": "https://bpl.bibliocommons.com/events/6a958f662dac6e003722eedf",
     "audience": "Children",
-    "id": "boston-public-library-255",
+    "id": "boston-public-library-254",
     "library": "Boston Public Library"
   },
   {
@@ -5767,7 +5744,7 @@
     "endTime": "19:30",
     "url": "https://bpl.bibliocommons.com/events/6a762cbc88e9bf28003643f4",
     "audience": "Adults",
-    "id": "boston-public-library-256",
+    "id": "boston-public-library-255",
     "library": "Boston Public Library"
   },
   {
@@ -5778,7 +5755,7 @@
     "endTime": "16:30",
     "url": "https://bpl.bibliocommons.com/events/6b04a7bc6aae8314dada6695",
     "audience": "Adults",
-    "id": "boston-public-library-257",
+    "id": "boston-public-library-256",
     "library": "Boston Public Library"
   },
   {
@@ -5789,7 +5766,7 @@
     "endTime": "18:00",
     "url": "https://bpl.bibliocommons.com/events/6a958f662dac6e003722eee0",
     "audience": "Children",
-    "id": "boston-public-library-258",
+    "id": "boston-public-library-257",
     "library": "Boston Public Library"
   },
   {
@@ -5800,7 +5777,7 @@
     "endTime": "18:00",
     "url": "https://bpl.bibliocommons.com/events/6a958f662dac6e003722eee1",
     "audience": "Children",
-    "id": "boston-public-library-259",
+    "id": "boston-public-library-258",
     "library": "Boston Public Library"
   },
   {
@@ -5811,7 +5788,7 @@
     "endTime": "18:00",
     "url": "https://bpl.bibliocommons.com/events/6a958f662dac6e003722eee2",
     "audience": "Children",
-    "id": "boston-public-library-260",
+    "id": "boston-public-library-259",
     "library": "Boston Public Library"
   },
   {
@@ -5822,7 +5799,7 @@
     "endTime": "19:00",
     "url": "https://bpl.bibliocommons.com/events/6b19c128a2cc91003a554dc7",
     "audience": "Adults",
-    "id": "boston-public-library-261",
+    "id": "boston-public-library-260",
     "library": "Boston Public Library"
   },
   {
@@ -5833,7 +5810,7 @@
     "endTime": "18:00",
     "url": "https://bpl.bibliocommons.com/events/6a958f662dac6e003722eee3",
     "audience": "Children",
-    "id": "boston-public-library-262",
+    "id": "boston-public-library-261",
     "library": "Boston Public Library"
   },
   {
@@ -5844,7 +5821,7 @@
     "endTime": "18:00",
     "url": "https://bpl.bibliocommons.com/events/6a958f662dac6e003722eee4",
     "audience": "Children",
-    "id": "boston-public-library-263",
+    "id": "boston-public-library-262",
     "library": "Boston Public Library"
   },
   {
@@ -5855,7 +5832,7 @@
     "endTime": "18:00",
     "url": "https://bpl.bibliocommons.com/events/6a958f662dac6e003722eee5",
     "audience": "Children",
-    "id": "boston-public-library-264",
+    "id": "boston-public-library-263",
     "library": "Boston Public Library"
   },
   {
@@ -5866,7 +5843,7 @@
     "endTime": "18:00",
     "url": "https://bpl.bibliocommons.com/events/6a958f662dac6e003722eee6",
     "audience": "Children",
-    "id": "boston-public-library-265",
+    "id": "boston-public-library-264",
     "library": "Boston Public Library"
   },
   {
@@ -5877,7 +5854,7 @@
     "endTime": "18:00",
     "url": "https://bpl.bibliocommons.com/events/6a958f662dac6e003722eee7",
     "audience": "Children",
-    "id": "boston-public-library-266",
+    "id": "boston-public-library-265",
     "library": "Boston Public Library"
   },
   {
@@ -5888,7 +5865,7 @@
     "endTime": "18:00",
     "url": "https://bpl.bibliocommons.com/events/6a958f662dac6e003722eee8",
     "audience": "Children",
-    "id": "boston-public-library-267",
+    "id": "boston-public-library-266",
     "library": "Boston Public Library"
   },
   {
@@ -5899,7 +5876,7 @@
     "endTime": "14:00",
     "url": "https://bpl.bibliocommons.com/events/6b1c08c6c3c08a00336b4379",
     "audience": "Adults",
-    "id": "boston-public-library-268",
+    "id": "boston-public-library-267",
     "library": "Boston Public Library"
   },
   {
@@ -5910,7 +5887,7 @@
     "endTime": "18:00",
     "url": "https://bpl.bibliocommons.com/events/6a958f662dac6e003722eee9",
     "audience": "Children",
-    "id": "boston-public-library-269",
+    "id": "boston-public-library-268",
     "library": "Boston Public Library"
   },
   {
@@ -5921,7 +5898,7 @@
     "endTime": "18:00",
     "url": "https://bpl.bibliocommons.com/events/6a958f662dac6e003722eeea",
     "audience": "Children",
-    "id": "boston-public-library-270",
+    "id": "boston-public-library-269",
     "library": "Boston Public Library"
   },
   {
@@ -5932,7 +5909,7 @@
     "endTime": "16:00",
     "url": "https://bpl.bibliocommons.com/events/6b1ab55fd1d542002ccccc38",
     "audience": "Adults",
-    "id": "boston-public-library-271",
+    "id": "boston-public-library-270",
     "library": "Boston Public Library"
   },
   {
@@ -5943,7 +5920,7 @@
     "endTime": "18:00",
     "url": "https://bpl.bibliocommons.com/events/6a958f662dac6e003722eeeb",
     "audience": "Children",
-    "id": "boston-public-library-272",
+    "id": "boston-public-library-271",
     "library": "Boston Public Library"
   },
   {
@@ -5954,7 +5931,7 @@
     "endTime": "18:00",
     "url": "https://bpl.bibliocommons.com/events/6a958f662dac6e003722eeec",
     "audience": "Children",
-    "id": "boston-public-library-273",
+    "id": "boston-public-library-272",
     "library": "Boston Public Library"
   },
   {
@@ -5965,7 +5942,7 @@
     "endTime": "18:00",
     "url": "https://bpl.bibliocommons.com/events/6a958f662dac6e003722eeed",
     "audience": "Children",
-    "id": "boston-public-library-274",
+    "id": "boston-public-library-273",
     "library": "Boston Public Library"
   },
   {
@@ -5976,7 +5953,7 @@
     "endTime": "11:00",
     "url": "https://bpl.bibliocommons.com/events/6997683b491b809c6f1afd11",
     "audience": "Adults",
-    "id": "boston-public-library-275",
+    "id": "boston-public-library-274",
     "library": "Boston Public Library"
   },
   {
@@ -5987,7 +5964,7 @@
     "endTime": "18:00",
     "url": "https://bpl.bibliocommons.com/events/6a958f662dac6e003722eeee",
     "audience": "Children",
-    "id": "boston-public-library-276",
+    "id": "boston-public-library-275",
     "library": "Boston Public Library"
   },
   {
@@ -5998,7 +5975,7 @@
     "endTime": "18:00",
     "url": "https://bpl.bibliocommons.com/events/6a958f662dac6e003722eeef",
     "audience": "Children",
-    "id": "boston-public-library-277",
+    "id": "boston-public-library-276",
     "library": "Boston Public Library"
   },
   {
@@ -6009,7 +5986,7 @@
     "endTime": "19:30",
     "url": "https://bpl.bibliocommons.com/events/6a762ca5c7e02e3d006e9eab",
     "audience": "Adults",
-    "id": "boston-public-library-278",
+    "id": "boston-public-library-277",
     "library": "Boston Public Library"
   },
   {
@@ -6020,7 +5997,7 @@
     "endTime": "16:30",
     "url": "https://bpl.bibliocommons.com/events/6b04a7bc6aae8314dada6696",
     "audience": "Adults",
-    "id": "boston-public-library-279",
+    "id": "boston-public-library-278",
     "library": "Boston Public Library"
   },
   {
@@ -6031,7 +6008,7 @@
     "endTime": "18:00",
     "url": "https://bpl.bibliocommons.com/events/6a958f662dac6e003722eef0",
     "audience": "Children",
-    "id": "boston-public-library-280",
+    "id": "boston-public-library-279",
     "library": "Boston Public Library"
   },
   {
@@ -6042,7 +6019,7 @@
     "endTime": "19:00",
     "url": "https://bpl.bibliocommons.com/events/6b19c128a2cc91003a554dc8",
     "audience": "Adults",
-    "id": "boston-public-library-281",
+    "id": "boston-public-library-280",
     "library": "Boston Public Library"
   },
   {
@@ -6053,7 +6030,7 @@
     "endTime": "16:30",
     "url": "https://bpl.bibliocommons.com/events/6aa9a7f586d8450031165e93",
     "audience": "Children",
-    "id": "boston-public-library-282",
+    "id": "boston-public-library-281",
     "library": "Boston Public Library"
   },
   {
@@ -6064,7 +6041,7 @@
     "endTime": "16:00",
     "url": "https://bpl.bibliocommons.com/events/6b1963f481a48c1d779a3bb6",
     "audience": "Children",
-    "id": "boston-public-library-283",
+    "id": "boston-public-library-282",
     "library": "Boston Public Library"
   },
   {
@@ -6075,7 +6052,7 @@
     "endTime": "16:00",
     "url": "https://bpl.bibliocommons.com/events/6b1ab55fd1d542002ccccc39",
     "audience": "Adults",
-    "id": "boston-public-library-284",
+    "id": "boston-public-library-283",
     "library": "Boston Public Library"
   },
   {
@@ -6086,7 +6063,7 @@
     "endTime": "14:00",
     "url": "https://bpl.bibliocommons.com/events/6b1c08b1c3c08a00336b4374",
     "audience": "Adults",
-    "id": "boston-public-library-285",
+    "id": "boston-public-library-284",
     "library": "Boston Public Library"
   },
   {
@@ -6097,7 +6074,7 @@
     "endTime": "16:30",
     "url": "https://bpl.bibliocommons.com/events/6b04a7bc6aae8314dada6697",
     "audience": "Adults",
-    "id": "boston-public-library-286",
+    "id": "boston-public-library-285",
     "library": "Boston Public Library"
   },
   {
@@ -6108,7 +6085,7 @@
     "endTime": "19:00",
     "url": "https://bpl.bibliocommons.com/events/6b19c128a2cc91003a554dc9",
     "audience": "Adults",
-    "id": "boston-public-library-287",
+    "id": "boston-public-library-286",
     "library": "Boston Public Library"
   },
   {
@@ -6119,7 +6096,7 @@
     "endTime": "19:30",
     "url": "https://bpl.bibliocommons.com/events/6a762c82cca66c2f00a8f1f6",
     "audience": "Adults",
-    "id": "boston-public-library-288",
+    "id": "boston-public-library-287",
     "library": "Boston Public Library"
   },
   {
@@ -6130,7 +6107,7 @@
     "endTime": "14:00",
     "url": "https://bpl.bibliocommons.com/events/6b2005ac12cb5700450e99fa",
     "audience": "Adults",
-    "id": "boston-public-library-289",
+    "id": "boston-public-library-288",
     "library": "Boston Public Library"
   },
   {
@@ -6141,7 +6118,7 @@
     "endTime": "16:00",
     "url": "https://bpl.bibliocommons.com/events/6b1ab55fd1d542002ccccc3a",
     "audience": "Adults",
-    "id": "boston-public-library-290",
+    "id": "boston-public-library-289",
     "library": "Boston Public Library"
   },
   {
@@ -6152,7 +6129,7 @@
     "endTime": "19:00",
     "url": "https://bpl.bibliocommons.com/events/6b19c128a2cc91003a554dca",
     "audience": "Adults",
-    "id": "boston-public-library-291",
+    "id": "boston-public-library-290",
     "library": "Boston Public Library"
   },
   {
@@ -6163,7 +6140,7 @@
     "endTime": "14:00",
     "url": "https://bpl.bibliocommons.com/events/6b2003babc2a230033571a97",
     "audience": "Adults",
-    "id": "boston-public-library-292",
+    "id": "boston-public-library-291",
     "library": "Boston Public Library"
   },
   {
@@ -6174,7 +6151,7 @@
     "endTime": "16:00",
     "url": "https://bpl.bibliocommons.com/events/6b1ab55fd1d542002ccccc3b",
     "audience": "Adults",
-    "id": "boston-public-library-293",
+    "id": "boston-public-library-292",
     "library": "Boston Public Library"
   },
   {
@@ -6185,7 +6162,7 @@
     "endTime": "19:00",
     "url": "https://bpl.bibliocommons.com/events/6b19c128a2cc91003a554dcb",
     "audience": "Adults",
-    "id": "boston-public-library-294",
+    "id": "boston-public-library-293",
     "library": "Boston Public Library"
   },
   {
@@ -6196,7 +6173,7 @@
     "endTime": "16:00",
     "url": "https://bpl.bibliocommons.com/events/6b1ab4c8d1d542002ccccc05",
     "audience": "Adults",
-    "id": "boston-public-library-295",
+    "id": "boston-public-library-294",
     "library": "Boston Public Library"
   },
   {
@@ -6207,7 +6184,7 @@
     "endTime": "14:00",
     "url": "https://bpl.bibliocommons.com/events/6b20039f821b6e002c12541c",
     "audience": "Adults",
-    "id": "boston-public-library-296",
+    "id": "boston-public-library-295",
     "library": "Boston Public Library"
   },
   {
@@ -6218,7 +6195,7 @@
     "endTime": "19:00",
     "url": "https://bpl.bibliocommons.com/events/6b19c128a2cc91003a554dcc",
     "audience": "Adults",
-    "id": "boston-public-library-297",
+    "id": "boston-public-library-296",
     "library": "Boston Public Library"
   },
   {
@@ -6229,7 +6206,7 @@
     "endTime": "16:00",
     "url": "https://bpl.bibliocommons.com/events/6b1ab4c8d1d542002ccccc06",
     "audience": "Adults",
-    "id": "boston-public-library-298",
+    "id": "boston-public-library-297",
     "library": "Boston Public Library"
   },
   {
@@ -6240,7 +6217,7 @@
     "endTime": "19:00",
     "url": "https://bpl.bibliocommons.com/events/6b19c128a2cc91003a554dcd",
     "audience": "Adults",
-    "id": "boston-public-library-299",
+    "id": "boston-public-library-298",
     "library": "Boston Public Library"
   },
   {
@@ -6251,7 +6228,7 @@
     "endTime": "14:00",
     "url": "https://bpl.bibliocommons.com/events/6b200368bc2a230033571a28",
     "audience": "Adults",
-    "id": "boston-public-library-300",
+    "id": "boston-public-library-299",
     "library": "Boston Public Library"
   },
   {
@@ -6262,7 +6239,7 @@
     "endTime": "16:00",
     "url": "https://bpl.bibliocommons.com/events/6b1ab4c8d1d542002ccccc07",
     "audience": "Adults",
-    "id": "boston-public-library-301",
+    "id": "boston-public-library-300",
     "library": "Boston Public Library"
   },
   {
@@ -6273,7 +6250,7 @@
     "endTime": "16:00",
     "url": "https://bpl.bibliocommons.com/events/6b1ab4c8d1d542002ccccc08",
     "audience": "Adults",
-    "id": "boston-public-library-302",
+    "id": "boston-public-library-301",
     "library": "Boston Public Library"
   },
   {
@@ -6284,7 +6261,7 @@
     "endTime": "14:00",
     "url": "https://bpl.bibliocommons.com/events/6b200036a2cc91003a565961",
     "audience": "Adults",
-    "id": "boston-public-library-303",
+    "id": "boston-public-library-302",
     "library": "Boston Public Library"
   }
 ]
