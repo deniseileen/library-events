@@ -571,17 +571,6 @@
     "library": "Melrose Public Library"
   },
   {
-    "title": "Library Closed",
-    "description": "The library is closed today.",
-    "date": "2026-12-25",
-    "startTime": "09:00",
-    "endTime": "17:00",
-    "url": "https://events.getlocalhop.com/library-closed/event/HmOwNLQrIA/",
-    "audience": "Children",
-    "id": "stoneham-public-library-0",
-    "library": "Stoneham Public Library"
-  },
-  {
     "title": "Drop-in Tech Support",
     "description": "This drop-in program is open to anyone looking for help with technology. Designed as a judgment-free space, library staff are here to assist with any questions you may have about your devices&mdash;laptops, tablets, smartphones, and more. We&rsquo;re also happy to help with general tech topics like email, filling out online forms or applications, and anything else you might be curious about. If you have questions about a specific device, please bring it with you if you&rsquo;re able. Questions? Reach out to Anna Powers | apowers@noblenet.org Sign up for our Stoneham Public Library newsletter, Illuminated Stacks, to stay up to date with programs and services.",
     "date": "2026-12-28",
@@ -589,7 +578,7 @@
     "endTime": "12:00",
     "url": "https://events.getlocalhop.com/dropin-tech-support/event/LF2Nb9cDns/",
     "audience": "Adults",
-    "id": "stoneham-public-library-1",
+    "id": "stoneham-public-library-0",
     "library": "Stoneham Public Library"
   },
   {
@@ -600,7 +589,7 @@
     "endTime": "19:30",
     "url": "https://events.getlocalhop.com/yoga-flow-with-sheila-kelley/event/vAqRfxAZeB/",
     "audience": "Adults",
-    "id": "stoneham-public-library-2",
+    "id": "stoneham-public-library-1",
     "library": "Stoneham Public Library"
   },
   {
@@ -611,7 +600,7 @@
     "endTime": "20:30",
     "url": "https://events.getlocalhop.com/monday-night-book-group/event/CnEqmdQJWk/",
     "audience": "Adults",
-    "id": "stoneham-public-library-3",
+    "id": "stoneham-public-library-2",
     "library": "Stoneham Public Library"
   },
   {
@@ -623,7 +612,7 @@
     "url": "https://events.getlocalhop.com/booked-and-babbling/event/rIo7rlIFxN/",
     "audience": "Children",
     "registrationRequired": true,
-    "id": "stoneham-public-library-4",
+    "id": "stoneham-public-library-3",
     "library": "Stoneham Public Library"
   },
   {
@@ -635,7 +624,7 @@
     "url": "https://events.getlocalhop.com/twilight-tales/event/4PV202QM6n/",
     "audience": "Children",
     "registrationRequired": true,
-    "id": "stoneham-public-library-5",
+    "id": "stoneham-public-library-4",
     "library": "Stoneham Public Library"
   },
   {
@@ -647,7 +636,7 @@
     "url": "https://events.getlocalhop.com/hooked-on-crafting/event/Rzmyf4QUjC/",
     "audience": "Adults",
     "registrationRequired": true,
-    "id": "stoneham-public-library-6",
+    "id": "stoneham-public-library-5",
     "library": "Stoneham Public Library"
   },
   {
@@ -658,7 +647,7 @@
     "endTime": "20:00",
     "url": "https://events.getlocalhop.com/enchanted-pages-society/event/X1xld7XFyJ/",
     "audience": "Adults",
-    "id": "stoneham-public-library-7",
+    "id": "stoneham-public-library-6",
     "library": "Stoneham Public Library"
   },
   {
@@ -669,7 +658,7 @@
     "endTime": "12:00",
     "url": "https://events.getlocalhop.com/dropin-tech-support/event/LF2Nb9cDns/",
     "audience": "Adults",
-    "id": "stoneham-public-library-8",
+    "id": "stoneham-public-library-7",
     "library": "Stoneham Public Library"
   },
   {
@@ -681,7 +670,7 @@
     "url": "https://events.getlocalhop.com/toddler-tales/event/YE92SYRa1X/",
     "audience": "Children",
     "registrationRequired": true,
-    "id": "stoneham-public-library-9",
+    "id": "stoneham-public-library-8",
     "library": "Stoneham Public Library"
   },
   {
@@ -693,7 +682,7 @@
     "url": "https://events.getlocalhop.com/noon-year-party/event/3fpGnJhMp4/",
     "audience": "Children",
     "registrationRequired": true,
-    "id": "stoneham-public-library-10",
+    "id": "stoneham-public-library-9",
     "library": "Stoneham Public Library"
   },
   {
@@ -704,7 +693,7 @@
     "endTime": "21:00",
     "url": "https://events.getlocalhop.com/library-closed-at-5-pm/event/h9tlZ94TGv/",
     "audience": "Children",
-    "id": "stoneham-public-library-11",
+    "id": "stoneham-public-library-10",
     "library": "Stoneham Public Library"
   },
   {
@@ -713,7 +702,7 @@
     "date": "2027-01-01",
     "url": "https://events.getlocalhop.com/library-closed/event/QXis2G6z5h/",
     "audience": "Children",
-    "id": "stoneham-public-library-12",
+    "id": "stoneham-public-library-11",
     "library": "Stoneham Public Library"
   },
   {
@@ -724,7 +713,7 @@
     "endTime": "12:00",
     "url": "https://events.getlocalhop.com/dropin-tech-support/event/LF2Nb9cDns/",
     "audience": "Adults",
-    "id": "stoneham-public-library-13",
+    "id": "stoneham-public-library-12",
     "library": "Stoneham Public Library"
   },
   {
@@ -736,7 +725,7 @@
     "url": "https://events.getlocalhop.com/art-with-erica/event/juCNeFDMxC/",
     "audience": "Adults",
     "registrationRequired": true,
-    "id": "stoneham-public-library-14",
+    "id": "stoneham-public-library-13",
     "library": "Stoneham Public Library"
   },
   {
@@ -747,7 +736,7 @@
     "endTime": "19:30",
     "url": "https://events.getlocalhop.com/gentle-yoga/event/cz3AEicTdP/",
     "audience": "Adults",
-    "id": "stoneham-public-library-15",
+    "id": "stoneham-public-library-14",
     "library": "Stoneham Public Library"
   },
   {
@@ -758,7 +747,7 @@
     "endTime": "12:00",
     "url": "https://events.getlocalhop.com/dropin-tech-support/event/LF2Nb9cDns/",
     "audience": "Adults",
-    "id": "stoneham-public-library-16",
+    "id": "stoneham-public-library-15",
     "library": "Stoneham Public Library"
   },
   {
@@ -769,7 +758,7 @@
     "endTime": "17:00",
     "url": "https://events.getlocalhop.com/jeff-kinney-author-talk/event/IfswdhTYzX/",
     "audience": "Children",
-    "id": "stoneham-public-library-17",
+    "id": "stoneham-public-library-16",
     "library": "Stoneham Public Library"
   },
   {
@@ -780,7 +769,7 @@
     "endTime": "20:30",
     "url": "https://events.getlocalhop.com/mysteries-around-the-world-book-group/event/IlqPwUAUFW/",
     "audience": "Adults",
-    "id": "stoneham-public-library-18",
+    "id": "stoneham-public-library-17",
     "library": "Stoneham Public Library"
   },
   {
@@ -791,7 +780,7 @@
     "endTime": "20:00",
     "url": "https://events.getlocalhop.com/chess-club/event/J1OfWjDfZW/",
     "audience": "Adults",
-    "id": "stoneham-public-library-19",
+    "id": "stoneham-public-library-18",
     "library": "Stoneham Public Library"
   },
   {
@@ -800,7 +789,7 @@
     "date": "2027-01-08",
     "url": "https://events.getlocalhop.com/casual-coloring-a-dropin-program/event/t4WeXyNbfp/",
     "audience": "Adults",
-    "id": "stoneham-public-library-20",
+    "id": "stoneham-public-library-19",
     "library": "Stoneham Public Library"
   },
   {
@@ -811,7 +800,7 @@
     "endTime": "12:00",
     "url": "https://events.getlocalhop.com/dropin-tech-support/event/LF2Nb9cDns/",
     "audience": "Adults",
-    "id": "stoneham-public-library-21",
+    "id": "stoneham-public-library-20",
     "library": "Stoneham Public Library"
   },
   {
@@ -823,7 +812,7 @@
     "url": "https://events.getlocalhop.com/community-reiki-clinic/event/7A0qo4vCEo/",
     "audience": "Adults",
     "registrationRequired": true,
-    "id": "stoneham-public-library-22",
+    "id": "stoneham-public-library-21",
     "library": "Stoneham Public Library"
   },
   {
@@ -834,7 +823,7 @@
     "endTime": "14:30",
     "url": "https://events.getlocalhop.com/documentary-wow/event/PJ6R2oPKDn/",
     "audience": "Adults",
-    "id": "stoneham-public-library-23",
+    "id": "stoneham-public-library-22",
     "library": "Stoneham Public Library"
   },
   {
@@ -845,7 +834,7 @@
     "endTime": "12:00",
     "url": "https://events.getlocalhop.com/dropin-tech-support/event/LF2Nb9cDns/",
     "audience": "Adults",
-    "id": "stoneham-public-library-24",
+    "id": "stoneham-public-library-23",
     "library": "Stoneham Public Library"
   },
   {
@@ -857,7 +846,7 @@
     "url": "https://events.getlocalhop.com/mahjong-club/event/pj2vsOilF6/",
     "audience": "Adults",
     "registrationRequired": true,
-    "id": "stoneham-public-library-25",
+    "id": "stoneham-public-library-24",
     "library": "Stoneham Public Library"
   },
   {
@@ -868,7 +857,7 @@
     "endTime": "12:00",
     "url": "https://events.getlocalhop.com/dropin-tech-support/event/LF2Nb9cDns/",
     "audience": "Adults",
-    "id": "stoneham-public-library-26",
+    "id": "stoneham-public-library-25",
     "library": "Stoneham Public Library"
   },
   {
@@ -879,7 +868,7 @@
     "endTime": "20:00",
     "url": "https://events.getlocalhop.com/documentary-wow-discussion/event/lxdYaaeXfv/",
     "audience": "Adults",
-    "id": "stoneham-public-library-27",
+    "id": "stoneham-public-library-26",
     "library": "Stoneham Public Library"
   },
   {
@@ -890,7 +879,7 @@
     "endTime": "20:00",
     "url": "https://events.getlocalhop.com/chess-club/event/J1OfWjDfZW/",
     "audience": "Adults",
-    "id": "stoneham-public-library-28",
+    "id": "stoneham-public-library-27",
     "library": "Stoneham Public Library"
   },
   {
@@ -901,7 +890,7 @@
     "endTime": "20:00",
     "url": "https://events.getlocalhop.com/caro-claire-burke-authortalk/event/gAdL7uXovB/",
     "audience": "Adults",
-    "id": "stoneham-public-library-29",
+    "id": "stoneham-public-library-28",
     "library": "Stoneham Public Library"
   },
   {
@@ -910,7 +899,7 @@
     "date": "2027-01-15",
     "url": "https://events.getlocalhop.com/casual-coloring-a-dropin-program/event/t4WeXyNbfp/",
     "audience": "Adults",
-    "id": "stoneham-public-library-30",
+    "id": "stoneham-public-library-29",
     "library": "Stoneham Public Library"
   },
   {
@@ -921,7 +910,7 @@
     "endTime": "12:00",
     "url": "https://events.getlocalhop.com/dropin-tech-support/event/LF2Nb9cDns/",
     "audience": "Adults",
-    "id": "stoneham-public-library-31",
+    "id": "stoneham-public-library-30",
     "library": "Stoneham Public Library"
   },
   {
@@ -932,7 +921,7 @@
     "endTime": "14:45",
     "url": "https://events.getlocalhop.com/friday-movie-matinee/event/T6FHwD0q6j/",
     "audience": "Adults",
-    "id": "stoneham-public-library-32",
+    "id": "stoneham-public-library-31",
     "library": "Stoneham Public Library"
   },
   {
@@ -943,7 +932,7 @@
     "endTime": "11:00",
     "url": "https://events.getlocalhop.com/slow-flow-yoga/event/gAHjTcJOIC/",
     "audience": "Teens",
-    "id": "stoneham-public-library-33",
+    "id": "stoneham-public-library-32",
     "library": "Stoneham Public Library"
   },
   {
@@ -954,7 +943,7 @@
     "endTime": "15:00",
     "url": "https://events.getlocalhop.com/brandi-sellerzjackson-author-talk/event/zyxz0tGkSm/",
     "audience": "Adults",
-    "id": "stoneham-public-library-34",
+    "id": "stoneham-public-library-33",
     "library": "Stoneham Public Library"
   },
   {
@@ -965,7 +954,7 @@
     "endTime": "16:30",
     "url": "https://events.getlocalhop.com/teen-craft-collective/event/yrNlRGjsdV/",
     "audience": "Teens",
-    "id": "stoneham-public-library-35",
+    "id": "stoneham-public-library-34",
     "library": "Stoneham Public Library"
   },
   {
@@ -976,7 +965,7 @@
     "endTime": "20:00",
     "url": "https://events.getlocalhop.com/gaming-night/event/1FR247hqXG/",
     "audience": "Teens",
-    "id": "stoneham-public-library-36",
+    "id": "stoneham-public-library-35",
     "library": "Stoneham Public Library"
   },
   {
@@ -987,7 +976,7 @@
     "endTime": "10:30",
     "url": "https://events.getlocalhop.com/baby-bumble/event/h4cWmVfJy0/",
     "audience": "Children",
-    "id": "stoneham-public-library-37",
+    "id": "stoneham-public-library-36",
     "library": "Stoneham Public Library"
   },
   {
@@ -998,7 +987,7 @@
     "endTime": "12:00",
     "url": "https://events.getlocalhop.com/dropin-tech-support/event/LF2Nb9cDns/",
     "audience": "Adults",
-    "id": "stoneham-public-library-38",
+    "id": "stoneham-public-library-37",
     "library": "Stoneham Public Library"
   },
   {
@@ -1010,7 +999,7 @@
     "url": "https://events.getlocalhop.com/afterschool-stories/event/AGRY1pXwg9/",
     "audience": "Children",
     "registrationRequired": true,
-    "id": "stoneham-public-library-39",
+    "id": "stoneham-public-library-38",
     "library": "Stoneham Public Library"
   },
   {
@@ -1021,7 +1010,7 @@
     "endTime": "20:00",
     "url": "https://events.getlocalhop.com/film-club/event/U2byGn5Byq/",
     "audience": "Adults",
-    "id": "stoneham-public-library-40",
+    "id": "stoneham-public-library-39",
     "library": "Stoneham Public Library"
   },
   {
@@ -1033,7 +1022,7 @@
     "url": "https://events.getlocalhop.com/storytime-with-melissa/event/YII3I6wXNz/",
     "audience": "Children",
     "registrationRequired": true,
-    "id": "stoneham-public-library-41",
+    "id": "stoneham-public-library-40",
     "library": "Stoneham Public Library"
   },
   {
@@ -1044,7 +1033,7 @@
     "endTime": "15:00",
     "url": "https://events.getlocalhop.com/stephanie-krzywonos-author-talk/event/3bLANPtRd7/",
     "audience": "Adults",
-    "id": "stoneham-public-library-42",
+    "id": "stoneham-public-library-41",
     "library": "Stoneham Public Library"
   },
   {
@@ -1055,7 +1044,7 @@
     "endTime": "20:00",
     "url": "https://events.getlocalhop.com/chess-club/event/J1OfWjDfZW/",
     "audience": "Adults",
-    "id": "stoneham-public-library-43",
+    "id": "stoneham-public-library-42",
     "library": "Stoneham Public Library"
   },
   {
@@ -1067,7 +1056,7 @@
     "url": "https://events.getlocalhop.com/embroidery-with-yuchin/event/DJhFLgtFAZ/",
     "audience": "Teens",
     "registrationRequired": true,
-    "id": "stoneham-public-library-44",
+    "id": "stoneham-public-library-43",
     "library": "Stoneham Public Library"
   },
   {
@@ -1076,7 +1065,7 @@
     "date": "2027-01-22",
     "url": "https://events.getlocalhop.com/casual-coloring-a-dropin-program/event/t4WeXyNbfp/",
     "audience": "Adults",
-    "id": "stoneham-public-library-45",
+    "id": "stoneham-public-library-44",
     "library": "Stoneham Public Library"
   },
   {
@@ -1088,7 +1077,7 @@
     "url": "https://events.getlocalhop.com/babytime/event/4ZTXuoMeYZ/",
     "audience": "Children",
     "registrationRequired": true,
-    "id": "stoneham-public-library-46",
+    "id": "stoneham-public-library-45",
     "library": "Stoneham Public Library"
   },
   {
@@ -1099,7 +1088,7 @@
     "endTime": "12:00",
     "url": "https://events.getlocalhop.com/dropin-tech-support/event/LF2Nb9cDns/",
     "audience": "Adults",
-    "id": "stoneham-public-library-47",
+    "id": "stoneham-public-library-46",
     "library": "Stoneham Public Library"
   },
   {
@@ -1110,7 +1099,7 @@
     "endTime": "11:30",
     "url": "https://events.getlocalhop.com/toys-and-tots/event/Hv40RBxjYY/",
     "audience": "Children",
-    "id": "stoneham-public-library-48",
+    "id": "stoneham-public-library-47",
     "library": "Stoneham Public Library"
   },
   {
@@ -1121,7 +1110,7 @@
     "endTime": "16:00",
     "url": "https://events.getlocalhop.com/cozy-coloring/event/BrxlbZyVjA/",
     "audience": "Teens",
-    "id": "stoneham-public-library-49",
+    "id": "stoneham-public-library-48",
     "library": "Stoneham Public Library"
   },
   {
@@ -1132,7 +1121,7 @@
     "endTime": "13:30",
     "url": "https://events.getlocalhop.com/wip-and-sip/event/e3v0du48F0/",
     "audience": "Teens",
-    "id": "stoneham-public-library-50",
+    "id": "stoneham-public-library-49",
     "library": "Stoneham Public Library"
   },
   {
@@ -1143,7 +1132,7 @@
     "endTime": "13:00",
     "url": "https://events.getlocalhop.com/lego-builders/event/OBTLALEwlj/",
     "audience": "Children",
-    "id": "stoneham-public-library-51",
+    "id": "stoneham-public-library-50",
     "library": "Stoneham Public Library"
   },
   {
